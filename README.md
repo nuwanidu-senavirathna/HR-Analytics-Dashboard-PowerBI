@@ -59,7 +59,7 @@ This project presents a comprehensive **HR Analytics Dashboard** developed using
 - Attrition by Department
 - Attrition by Age Group
 - Attrition by Gender
-- Attrition by Salary
+- Attrition by Job Level
 - Retention Insights
 
 ---
