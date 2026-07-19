@@ -1,0 +1,1011 @@
+Employee_ID,Age,Gender,Marital_Status,Education_Level,Department,Location,Employment_Type,Job_Level,Monthly_Salary_LKR,Years_at_Company,Performance_Score,Training_Hours,Absenteeism_Days,Engagement_Score,Job_Satisfaction_Score,Promotions_Last_5_Years,Overtime_Hours_Per_Month,Recruitment_Source,Attrition,Annual_Salary_LKR
+G15_E00724,25,Female,Married,Professional Qualification,Marketing,Jaffna,Permanent,3,72872,15.1,5,7,12,,3.07,4,60,Referral,No,874464
+G15_E00602,45,Male,Single,Professional Qualification,IT ,Kandy,Part-time,2,184087,0.5,3,1,28,4.81,3.24,0,52,Job Portal,Yes,2209044
+G15_E00261,55,Male,Single,Diploma,Logistics,Kurunegala,Intern,4,140170,20.5,2,84,18,,2.11,1,98,Agency,Yes,1682040
+G15_E00535,59,Female,Married,Master,Production,Negombo,Contract,3,128984,0.3,5,113,28,3.02,2.71,0,63,LinkedIn,No,1547808
+G15_E00482,21,Male,Single,Diploma,Production,Colombo,Intern,4,102678,22.7,0,73,11,1.16,4.28,0,14,Walk-in,Yes,1232136
+G15_E00049,32,Female,Married,Diploma,Production,Matara,Permanent,4,149265,6.6,5,69,13,3.24,4.07,2,30,Walk-in,No,1791180
+G15_E00046,60,Female,Single,Professional Qualification,Production,Jaffna,Permanent,4,42636,23.1,1,52,16,2.27,1.52,1,6,Walk-in,No,511632
+G15_E00691,34,Female,Married,Master,Operations,Kurunegala,Intern,3,228741,19,3,90,39,1.64,1.04,0,26,Campus Hiring,Yes,2744892
+G15_E00174,33,Female,Single,Professional Qualification,Finance,Kandy,Contract,2,121231,24.7,4,101,33,1.59,4.76,2,80,Job Portal,No,1454772
+G15_E00400,31,Female,Married,A/L,Marketing,Galle,Intern,3,182229,5,4,28,25,2.32,3.64,4,19,Referral,No,2186748
+G15_E00884,50,Male,Married,Bachelor,IT,Matara,Part-time,1,167539,11,2,77,10,1.64,3.04,0,48,Campus Hiring,Yes,2010468
+G15_E00798,51,Male,Single,Diploma,Marketing,Negombo,Permanent,4,230404,17.3,3,110,2,4,1.07,2,49,Job Portal,Yes,2534444
+G15_E00469,20,Female,Married,Professional Qualification,IT ,Negombo,Intern,4,96315,5.5,5,52,37,4.74,2.03,2,93,Referral,No,1155780
+G15_E00954,27,Female,Single,Professional Qualification,Marketing,Colombo,Part-time,4,78431,10,4,85,37,3.95,3.01,1,52,Agency,No,941172
+G15_E00208,23,Male,Single,Professional Qualification,Marketing,Colombo,Intern,3,148103,24.9,4,118,31,2.08,1.87,4,72,Job Portal,No,1777236
+G15_E00914,26,Male,Single,Professional Qualification,Logistics,Negombo,Contract,5,,16.2,3,25,18,3.68,3.82,3,33,LinkedIn,Yes,
+G15_E00948,33,Male,Single,Bachelor,Production,Colombo,Permanent,3,72889,17.4,5,115,17,2.39,1.29,2,52,Referral,No,874668
+G15_E00285,48,Male,Single,Professional Qualification,Operations,Matara,Part-time,3,223554,17.9,2,17,14,1.17,4.89,3,19,Job Portal,No,2682648
+G15_E00137,56,Female,Single,Diploma,Production,Jaffna,Intern,2,193935,16.9,3,17,32,4.38,1.33,1,28,Agency,No,2327220
+G15_E00554,60,Female,Single,Diploma,HR,Kurunegala,Permanent,4,133945,14.5,4,66,27,1.29,3.78,2,96,Job Portal,Yes,1607340
+G15_E00257,26,Male,Single,Diploma,Sales,Kandy,Permanent,4,,11.1,5,99,35,1.02,1.72,3,27,Walk-in,No,
+G15_E00953,33,male ,Single,Professional Qualification,Customer Service,Colombo,Part-time,4,188256,22.9,4,118,11,,2.62,3,55,Campus Hiring,No,2259072
+G15_E00715,51,Female,Single,Diploma,Marketing,Jaffna,Permanent,5,220920,5.3,1,48,37,4.67,3.31,4,47,Campus Hiring,No,2651040
+G15_E00672,24,Male,Married,Master,IT ,Colombo,Permanent,2,169675,2.4,5,62,15,1.74,3.52,1,41,LinkedIn,Yes,2036100
+G15_E00980,59,Male,Single,Diploma,Marketing,Kurunegala,Part-time,4,48228,5.6,2,94,2,3.6,1.41,3,28,Job Portal,Yes,578736
+G15_E00734,48,Male,Single,A/L,Operations,Matara,Permanent,1,237777,17.3,3,59,19,3.52,1.18,1,8,Campus Hiring,No,2853324
+G15_E00983,41,Female,Single,Master,IT,Negombo,Part-time,2,135548,0.5,1,49,12,1.46,2.78,3,53,Walk-in,Yes,1626576
+G15_E00544,20,Male,Married,A/L,Production,Kandy,Intern,2,219420,6.9,5,28,19,1.51,3.51,4,50,Job Portal,No,2633040
+G15_E00341,52,Male,Married,Master,Finance,Negombo,Permanent,5,141675,15.9,2,65,38,1.66,4.57,2,28,Referral,Yes,1700100
+G15_E00283,47,Male,Single,Master,Production,Kurunegala,Contract,3,175029,24.7,2,32,35,3.87,3.1,4,75,Job Portal,Yes,2100348
+G15_E00100,50,Female,Married,Professional Qualification,Production,Galle,Intern,1,101796,1.1,1,61,1,4.33,2.74,2,2,Agency,No,1221552
+G15_E00109,54,Male,Married,Professional Qualification,Logistics,Galle,Intern,5,140724,3,4,17,13,3.89,1.71,4,72,Campus Hiring,No,1688688
+G15_E00160,46,Female,Married,Master,Finance,Negombo,Permanent,4,121613,5.9,1,67,6,4.44,4.54,3,88,Agency,No,1459356
+G15_E00281,53,Female,Married,Bachelor,Sales,Kurunegala,Part-time,2,30622,0.4,2,54,7,4.62,2.51,0,48,Walk-in,No,367464
+G15_E00921,60,Male,Single,Master,HR,Kurunegala,Contract,3,172835,12.6,2,3,0,3.97,2.68,4,56,Referral,No,2074020
+G15_E00964,34,Male,Married,Diploma,Finance,Colombo,Contract,2,241112,2.1,4,67,21,1.39,3.19,1,98,Walk-in,No,2893344
+G15_E00556,47,Female,Single,Professional Qualification,HR,Kurunegala,Part-time,1,65053,17.7,4,15,16,4.31,2.04,1,19,Campus Hiring,Yes,780636
+G15_E00166,41,Male,Married,Diploma,Marketing,Kandy,Permanent,3,171310,8.2,4,62,23,2.79,2.52,2,63,Job Portal,No,2055720
+G15_E00452,31,Male,Single,Professional Qualification,IT,Kandy,Contract,1,153737,20.3,5,61,32,2.68,2.28,1,92,Job Portal,No,1844844
+G15_E00864,59,Female,Married,Diploma,Production,Jaffna,Intern,3,137078,24.4,1,26,5,4.43,4.42,0,63,Referral,No,1644936
+G15_E00679,38,Female,Married,Master,Finance,Matara,Part-time,1,202495,9.9,1,40,13,3.16,1.87,4,96,Agency,No,2429940
+G15_E00254,,Female,Married,A/L,HR,Galle,Part-time,4,200879,7,5,85,0,4.52,1.47,2,5,LinkedIn,No,2410548
+G15_E00693,27,Male,Single,Professional Qualification,Sales,Matara,Permanent,5,148375,8.1,1,82,22,1.38,3.71,2,68,Walk-in,No,1780500
+G15_E00926,25,Female,Single,Diploma,Production,Kurunegala,Intern,2,228459,10.7,5,96,24,4.38,2.81,4,71,Campus Hiring,Yes,2741508
+G15_E00339,28,Female,Single,Master,Operations,Jaffna,Contract,1,124345,2.6,5,69,20,2.97,1.4,2,77,Referral,No,1492140
+G15_E00366,28,Male,Married,A/L,Operations,Kandy,Part-time,4,125286,12.8,3,31,12,1.63,2.88,2,73,Agency,Yes,1503432
+G15_E00783,51,Female,Married,Diploma,Finance,Jaffna,Intern,5,228238,14.5,5,90,10,1.37,2.29,3,33,LinkedIn,No,2738856
+G15_E00375,51,Male,Single,A/L,IT ,Galle,Contract,4,58261,8.1,5,54,2,2.11,2.17,2,81,Referral,No,699132
+G15_E00058,22,Male,Married,A/L,Operations,Galle,Contract,5,219363,15.5,1,94,34,1.64,3.08,1,83,Referral,No,2632356
+G15_E00354,40,Male,Single,Diploma,IT,Kandy,Permanent,1,49975,15.6,5,60,35,3.04,4.24,3,53,Agency,No,599700
+G15_E00860,31,Male,Single,Master,Marketing,Jaffna,Part-time,1,173367,9.6,1,46,7,3.81,3.93,1,38,LinkedIn,Yes,2080404
+G15_E00589,52,Female,Married,Professional Qualification,Sales,Matara,Contract,1,236735,23.5,4,112,31,4.93,4.2,3,32,Job Portal,No,2840820
+G15_E00123,35,Male,Married,Diploma,Marketing,Jaffna,Contract,3,76008,7.8,3,116,0,1.96,1.03,2,45,Job Portal,No,912096
+G15_E00495,22,Female,Married,Bachelor,Production,Kurunegala,Intern,2,152977,19.8,1,99,10,4.78,3.35,2,26,Agency,No,1835724
+G15_E00270,36,Male,Single,Diploma,Customer Service,Galle,Permanent,1,75539,3.6,1,91,27,1.9,3.8,2,74,Campus Hiring,Yes,906468
+G15_E00213,49,Female,Married,A/L,Sales,Matara,Intern,5,31640,20.7,5,114,8,3.22,3.4,0,17,Job Portal,No,379680
+G15_E00157,43,Male,Married,Professional Qualification,Logistics,Negombo,Part-time,1,126850,10.4,1,35,24,2.81,3.96,1,24,Agency,Yes,1522200
+G15_E00697,30,Female,Married,Bachelor,Operations,Colombo,Part-time,5,197343,20.8,5,16,9,3.7,2.3,0,87,Referral,No,2368116
+G15_E00164,50,Female,Married,Master,Logistics,Kandy,Part-time,2,232603,4,1,46,9,2.44,4.59,2,83,Walk-in,No,2791236
+G15_E00468,59,Male,Married,A/L,Logistics,Galle,Part-time,3,174126,5.8,3,84,12,1.33,2.07,4,9,LinkedIn,Yes,2089512
+G15_E00369,,Male,Single,Professional Qualification,Marketing,Galle,Permanent,4,120273,17.4,4,34,23,3.1,4.69,2,92,Campus Hiring,No,1443276
+G15_E00788,28,Female,Single,Professional Qualification,Customer Service,Colombo,Part-time,5,187541,22.7,4,55,29,4.77,2.63,2,23,LinkedIn,No,2250492
+G15_E00942,49,Male,Single,A/L,IT,Kurunegala,Intern,2,33818,1.9,4,70,5,4.54,2.61,3,76,Referral,Yes,405816
+G15_E00356,30,Female,Single,Professional Qualification,Finance,Colombo,Intern,4,77274,15.7,1,112,17,,2.36,2,99,LinkedIn,Yes,927288
+G15_E00419,49,Female,Married,Professional Qualification,Sales,Matara,Permanent,2,74133,6.2,1,50,27,4.9,1.13,3,36,Campus Hiring,No,889596
+G15_E00974,24,Female,Single,Master,Logistics,Kurunegala,Intern,1,170114,24.4,2,104,25,2.16,4.23,0,98,Agency,No,2041368
+G15_E00253,30,Female,Married,A/L,Finance,Matara,Contract,1,44669,17.3,1,103,1,2.77,1.58,2,82,Agency,Yes,536028
+G15_E00195,28,Female,Married,Diploma,Operations,Galle,Intern,2,56441,22,2,87,5,2.9,3.7,3,16,Agency,Yes,677292
+G15_E00374,52,Female,Single,Master,Marketing,Negombo,Contract,1,36060,0.9,3,115,12,3.7,1.3,4,12,Campus Hiring,Yes,432720
+G15_E00501,41,Female,Married,Diploma,Sales,Colombo,Contract,2,71711,15.8,1,109,37,1.63,4.64,3,59,Job Portal,No,860532
+G15_E00384,,Female,Married,Master,HR,Matara,Part-time,5,68992,5.6,5,69,39,2.41,4.37,4,45,Agency,No,827904
+G15_E00968,30,Female,Married,Master,Marketing,Kurunegala,Contract,2,192351,15.7,2,39,11,3.87,4.8,4,55,Job Portal,No,2308212
+G15_E00426,40,Male,Single,Professional Qualification,Customer Service,Colombo,Intern,1,186168,21.7,2,55,37,4.2,1.85,4,70,LinkedIn,No,2234016
+G15_E00235,48,Male,Single,Bachelor,Logistics,Kurunegala,Permanent,5,174078,21.7,4,6,28,2.37,2.14,3,99,Agency,No,2088936
+G15_E00459,31,Female,Married,Master,IT,Colombo,Contract,1,110972,5.4,4,16,18,4.4,1.46,4,42,Referral,No,1331664
+G15_E00662,47,Male,Single,Professional Qualification,Production,Kurunegala,Part-time,5,110020,1.1,2,17,26,4.82,2.87,0,12,Campus Hiring,Yes,1320240
+G15_E00263,39,Male,Married,Professional Qualification,HR,Matara,Intern,4,225535,8.4,2,106,13,4.92,3,4,87,LinkedIn,Yes,2706420
+G15_E00580,,Female,Single,Master,Production,Jaffna,Permanent,1,194415,11,2,113,27,4.47,1.34,3,79,Campus Hiring,No,2332980
+G15_E00449,37,Female,Single,Bachelor,Operations,Jaffna,Part-time,3,113395,17.9,2,74,2,1.2,1.13,2,15,Agency,No,1360740
+G15_E00211,27,Male,Single,Bachelor,IT,Matara,Intern,5,228818,13.5,4,77,3,3.53,3.51,0,62,LinkedIn,No,2745816
+G15_E00522,21,Female,Single,Master,HR,Colombo,Part-time,2,213083,5.3,2,51,36,1.84,3.12,3,28,Walk-in,Yes,2556996
+G15_E00145,37,Male,Married,A/L,IT,Jaffna,Intern,4,124522,4.1,1,57,1,4.65,2.25,1,2,Referral,No,1494264
+G15_E00918,15,Female,Married,Diploma,Finance,Kandy,Part-time,4,162090,19.7,2,59,17,4.92,4.49,4,92,Agency,No,1945080
+G15_E00916,55,Female,Single,Master,HR,Negombo,Permanent,3,156919,6.7,3,88,23,2.45,2.37,1,10,Referral,No,1883028
+G15_E00519,60,Male,Married,Master,Customer Service,Colombo,Part-time,5,45314,11.6,5,58,8,4.19,4.04,4,7,Agency,Yes,543768
+G15_E00531,56,Female,Married,Diploma,Marketing,Colombo,Part-time,1,66041,8.2,2,65,1,2.8,4.45,2,98,Job Portal,No,792492
+G15_E00637,28,Female,Single,A/L,Customer Service,Kandy,Permanent,2,235114,21.6,2,116,18,,2.99,1,83,Walk-in,No,2821368
+G15_E00365,23,Female,Married,Master,IT,Galle,Intern,2,120149,16.9,4,99,19,4.29,4.59,4,69,Job Portal,No,1441788
+G15_E00774,43,Female,Married,Diploma,IT,Kandy,Intern,2,188026,17.4,2,60,28,4.65,4.73,4,94,Campus Hiring,No,2256312
+G15_E00799,58,Female,Married,Bachelor,HR,Galle,Part-time,3,207594,17.8,5,72,14,3.41,4.09,1,30,Campus Hiring,No,2491128
+G15_E00604,47,Female,Married,Bachelor,IT,Galle,Permanent,2,40854,5.5,4,61,29,2.24,4.46,2,98,Walk-in,Yes,490248
+G15_E00255,26,Male,Married,Bachelor,Sales,Colombo,Permanent,2,94643,7.2,5,6,25,1.85,1.09,4,92,Referral,No,1135716
+G15_E00001,54,Female,Married,Master,IT,Matara,Part-time,1,182968,19.8,4,118,20,3.72,4.02,4,45,Job Portal,No,2195616
+G15_E00486,35,Female,Single,Professional Qualification,Customer Service,Kurunegala,Permanent,5,110928,22.6,5,111,12,2.05,1.39,0,88,Campus Hiring,No,1331136
+G15_E00913,55,Male,Married,A/L,Sales,Matara,Permanent,5,38786,11.2,2,92,32,1.71,3.01,2,9,Job Portal,Yes,465432
+G15_E00797,35,Male,Single,A/L,HR,Kandy,Part-time,1,176024,3.2,3,49,38,1.08,2.31,4,61,Walk-in,No,2112288
+G15_E00667,25,Male,Single,Professional Qualification,Marketing,Kurunegala,Contract,2,57028,11,1,29,15,4.77,1.03,1,88,Referral,No,684336
+G15_E00956,46,Female,Single,Professional Qualification,HR,Jaffna,Permanent,4,234356,0.7,1,3,7,2.88,2.32,0,22,Referral,Yes,2812272
+G15_E00609,41,Male,Single,Diploma,IT,Galle,Intern,5,31105,12.8,4,85,10,1.03,2.27,3,32,Agency,Yes,373260
+G15_E00972,45,Male,Married,Master,Customer Service,Kandy,Contract,2,230668,24.7,3,58,18,4.55,3.37,1,36,Job Portal,Yes,2768016
+G15_E00021,35,Female,Single,Diploma,Operations,Galle,Intern,5,230613,1.6,4,61,29,3.12,1.51,1,61,Campus Hiring,No,2997969
+G15_E00433,26,Female,Single,A/L,,Jaffna,Part-time,4,246494,0.7,1,70,21,3.41,3.98,2,60,Job Portal,No,2957928
+G15_E00935,50,Female,Single,A/L,Finance,Jaffna,Part-time,4,214082,3.7,3,35,16,1.23,3.58,1,81,Job Portal,No,2568984
+G15_E00886,27,Male,Married,A/L,Sales,Kandy,permanent ,1,161083,18.1,5,33,33,2.17,4.03,1,11,Agency,No,1932996
+G15_E00381,53,Male,Married,Bachelor,Customer Service,Colombo,Intern,5,143920,10.9,3,110,25,4.14,3.73,2,38,Referral,No,1727040
+G15_E00405,40,Female,Single,Diploma,Production,Matara,Part-time,3,169882,17.7,5,47,28,4.56,2.34,3,59,Job Portal,yes,2038584
+G15_E00593,51,Female,Married,Bachelor,Customer Service,Negombo,Permanent,2,129621,0.3,5,78,13,1.68,4.26,1,69,LinkedIn,Yes,1555452
+G15_E00749,42,Female,Married,Bachelor,Logistics,Colombo,Intern,4,62396,20.4,2,59,27,2.56,1.13,0,86,Walk-in,No,748752
+G15_E00489,42,Male,Married,Diploma,Sales,Matara,Part-time,3,45634,16.3,2,59,30,2.48,2.98,2,21,LinkedIn,Yes,547608
+G15_E00194,60,Female,Single,Bachelor,Customer Service,Kurunegala,Permanent,5,207189,4.1,3,93,27,2.27,2.86,0,78,Walk-in,No,2486268
+G15_E00533,31,Female,Single,Professional Qualification,HR,Colombo,Contract,5,101367,17.5,3,46,30,2.74,1.1,1,31,Referral,No,1216404
+G15_E00939,22,Female,Single,Master,Customer Service,Matara,Intern,5,236200,17.1,2,17,6,1.73,2.87,2,16,LinkedIn,No,2834400
+G15_E00758,32,Male,Single,Master,Customer Service,Matara,Permanent,1,158669,22.1,4,93,11,4.91,3.38,4,52,Walk-in,No,1904028
+G15_E00488,37,Male,Married,Professional Qualification,Finance,Negombo,Intern,4,199000,4.9,5,65,13,1.22,1.68,3,21,LinkedIn,No,2388000
+G15_E00155,31,Male,Single,Professional Qualification,Marketing,Jaffna,Part-time,2,232613,9.1,5,59,4,4.05,2.73,4,92,Referral,No,2791356
+G15_E00297,21,Male,Married,A/L,Marketing,Galle,Permanent,2,130166,10.1,2,57,24,3.36,1.72,0,19,Agency,Yes,1561992
+G15_E00847,35,Male,Single,A/L,HR,Galle,Permanent,2,84405,4.7,2,20,25,1.2,2.08,3,92,LinkedIn,No,1012860
+G15_E00103,60,Male,Single,Bachelor,,Jaffna,Contract,3,152419,0.2,5,43,38,4.12,1.77,0,40,Walk-in,No,1829028
+G15_E00485,49,Male,Married,Professional Qualification,Marketing,Negombo,Intern,5,115355,24.8,2,87,4,1.49,1.12,3,44,Agency,No,1384260
+G15_E00139,30,Female,Married,A/L,Marketing,Kurunegala,Contract,3,,18.7,5,70,1,3.95,3.46,2,27,Campus Hiring,Yes,
+G15_E00537,45,Female,Married,Bachelor,Marketing,Negombo,Part-time,3,248696,2,3,11,32,1.54,1.54,0,96,LinkedIn,No,2984352
+G15_E00026,40,Female,Married,Master,Marketing,Jaffna,Permanent,5,145442,2.2,1,81,2,1.03,1.6,3,2,LinkedIn,No,1745304
+G15_E00386,59,Male,Married,Diploma,Production,Kurunegala,Contract,5,154090,7.1,2,118,21,3.97,3.93,2,33,Walk-in,Yes,1849080
+G15_E00674,31,Female,Married,Bachelor,Operations,Kandy,Intern,5,223886,5,5,71,38,4.32,1.96,3,81,Referral,No,2686632
+G15_E00172,54,Male,Single,Master,Production,Negombo,Contract,2,128939,15.3,2,64,1,1.31,1.08,4,80,Agency,No,1547268
+G15_E00303,55,Male,Single,A/L,Marketing,Kurunegala,Part-time,4,54684,1.6,4,76,18,3.69,4.03,3,97,Agency,No,656208
+G15_E00215,44,Male,Married,Bachelor,HR,Colombo,Intern,2,98453,15.7,1,112,18,1.79,3.31,4,81,Referral,Yes,1181436
+G15_E00681,25,Male,Single,A/L,Production,Negombo,Contract,2,153060,18.5,4,39,15,3.61,2.9,1,62,Agency,Yes,1836720
+G15_E00677,52,Female,Single,Professional Qualification,Marketing,Kandy,Permanent,4,,22.7,4,63,26,3.58,4.69,4,67,Campus Hiring,Yes,
+G15_E00961,38,Female,Married,Bachelor,Sales,Matara,Intern,3,49861,7.1,1,45,21,4.43,3.57,2,4,LinkedIn,No,598332
+G15_E00380,45,Male,Married,Diploma,HR,Kandy,Part-time,5,243566,13.3,3,94,20,3.18,1.75,1,17,LinkedIn,Yes,2922792
+G15_E00161,40,Female,Married,Diploma,HR,Colombo,Intern,1,148981,9.2,3,118,14,2.4,3.61,0,18,Referral,No,1787772
+G15_E00881,35,Male,Married,A/L,Sales,Negombo,Part-time,2,36035,15.3,1,87,23,2.85,4.53,4,79,Referral,No,432420
+G15_E00924,41,Male,Married,Diploma,Production,Kurunegala,Permanent,1,36844,6.6,5,26,31,4.73,1.58,4,98,Referral,No,442128
+G15_E00077,60,Male,Single,Bachelor,HR,Negombo,Intern,2,,3.1,5,92,6,3.61,2.27,2,59,Job Portal,Yes,
+G15_E00620,51,Male,Single,A/L,Customer Service,Galle,Part-time,3,212206,18.7,4,114,27,2.1,4.97,4,86,LinkedIn,No,2546472
+G15_E00922,24,Male,Married,Diploma,Customer Service,Negombo,Part-time,2,66915,16.6,5,89,1,3.92,3.25,4,83,Campus Hiring,No,802980
+G15_E00013,39,Male,Married,Master,Logistics,Colombo,Permanent,3,76869,6.6,1,107,17,3.11,3.19,0,50,Campus Hiring,No,922428
+G15_E00399,43,Male,Married,Diploma,Logistics,Colombo,Intern,4,127302,20,1,115,36,1.41,4.78,0,13,Walk-in,No,1527624
+G15_E00075,57,Male,Married,Bachelor,Logistics,Kandy,Intern,4,187881,1.8,5,26,5,2.32,1.29,2,70,Campus Hiring,No,2254572
+G15_E00443,39,Male,Single,Professional Qualification,Finance,Jaffna,Contract,1,92864,4.7,3,24,1,1.13,3.48,1,42,Referral,Yes,1114368
+G15_E00754,53,Male,Married,A/L,Marketing,Galle,Permanent,3,88297,24.4,5,51,17,4.14,2.12,4,10,Agency,Yes,1059564
+G15_E00003,30,Female,Married,A/L,Marketing,Jaffna,Permanent,4,235073,22.2,4,11,7,4.87,2.76,0,94,LinkedIn,No,2820876
+G15_E00197,54,Male,Single,A/L,IT,Colombo,Permanent,1,148664,14.7,5,3,30,1.2,4.66,2,78,LinkedIn,No,1783968
+G15_E00992,23,Female,Married,Master,HR,Matara,Part-time,5,109786,17.9,4,99,6,2.66,2.04,2,57,Agency,No,1317432
+G15_E00538,26,Male,Single,Professional Qualification,Customer Service,Jaffna,Permanent,2,136315,22.7,1,65,16,4.42,4.35,3,76,Agency,No,1635780
+G15_E00971,26,Male,Single,Diploma,HR,Kandy,Contract,5,141248,21.2,5,94,1,1.59,2.67,1,10,Referral,yes,1694976
+G15_E00188,53,Male,Married,Diploma,Finance,Negombo,Contract,4,130536,1.3,5,4,33,1.93,1.2,2,3,Job Portal,No,1566432
+G15_E00764,42,Male,Single,Master,,Negombo,Part-time,5,208358,5.3,2,36,2,3.91,1.15,4,18,Job Portal,No,2291938
+G15_E00020,50,Male,Married,Master,Marketing,Negombo,Intern,3,126917,17.8,4,17,37,3.46,1.75,1,48,LinkedIn,Yes,1523004
+G15_E00957,34,Female,Married,Diploma,Marketing,Matara,Permanent,1,54750,11,2,20,4,1.99,1.94,1,74,Agency,No,657000
+G15_E00932,45,Female,Married,A/L,Marketing,Kandy,Intern,1,33451,16.8,5,117,25,,3.21,2,37,Campus Hiring,No,401412
+G15_E00702,50,Male,Married,Diploma,Logistics,Kurunegala,Intern,3,170118,10.2,5,75,22,2.74,3.12,1,2,Referral,Yes,2041416
+G15_E00457,48,Male,Single,A/L,Sales,Kurunegala,Permanent,5,162070,15.7,2,107,17,3.71,1.38,3,15,Walk-in,No,1944840
+G15_E00995,28,Male,Single,Master,HR,Colombo,Part-time,2,54819,1.3,5,49,20,3.38,2.25,1,11,Job Portal,No,657828
+G15_E00214,51,Male,Single,A/L,HR,Galle,Permanent,1,74999,2.5,3,25,5,3.31,4.68,4,64,Agency,No,899988
+G15_E00432,,Female,Married,Bachelor,Logistics,Jaffna,Contract,3,167909,18.9,2,113,20,3.15,2.93,1,53,Agency,No,2014908
+G15_E00152,42,Female,Married,Diploma,Finance,Galle,Permanent,2,101684,9.8,4,82,27,1.73,4.53,1,51,LinkedIn,No,1220208
+G15_E00612,56,Female,Married,Diploma,Production,Colombo,Contract,2,136744,16.3,5,90,36,4.88,1.72,0,17,Job Portal,No,1640928
+G15_E00569,53,Female,Single,A/L,Logistics,Galle,Intern,3,174811,1.1,4,79,21,4.16,1.78,2,8,Job Portal,No,2097732
+G15_E00064,50,Female,Single,A/L,IT,Jaffna,Contract,1,130043,5.1,3,45,24,8,3.96,3,18,Walk-in,No,1560516
+G15_E00755,30,Male,Single,Diploma,Operations,Galle,Permanent,5,180733,16,1,84,12,3.34,2.63,3,34,Agency,No,2168796
+G15_E00526,27,Female,Married,A/L,Production,Colombo,Intern,2,99096,19.6,4,47,3,1.03,4.25,3,99,Walk-in,Yes,1189152
+G15_E00607,50,Male,Single,Bachelor,Logistics,Jaffna,Contract,1,203590,15.8,4,87,18,2.15,2.7,0,8,Agency,No,2443080
+G15_E00198,30,Female,Married,A/L,IT,Kandy,Intern,3,115129,3.5,4,81,25,4.01,3.31,3,4,Campus Hiring,No,1381548
+G15_E00536,28,Female,Married,A/L,Customer Service,Colombo,Contract,2,100548,8.2,3,58,28,3.08,4.56,1,78,Agency,No,1206576
+G15_E00851,34,Male,Married,Professional Qualification,Marketing,Galle,Intern,1,92032,2.6,3,85,36,4.66,4.61,0,46,Job Portal,yes,1104384
+G15_E00761,43,Female,Married,A/L,Finance,Galle,Part-time,1,97200,5.5,3,68,28,2.37,1.79,1,94,Job Portal,No,1166400
+G15_E00097,25,Female,Married,Bachelor,IT,Colombo,Intern,2,84906,2.6,4,112,35,3.73,1.03,2,91,Agency,No,1018872
+G15_E00148,32,Female,Married,A/L,Production,Negombo,Contract,2,80392,21.9,2,101,32,1.95,2.93,4,12,LinkedIn,Yes,964704
+G15_E00566,56,Female,Single,Bachelor,IT ,Matara,Permanent,2,208294,10.4,5,117,5,1.21,3.26,4,53,Referral,No,2499528
+G15_E00171,26,Female,Single,Professional Qualification,Operations,Colombo,Intern,1,93151,23.8,1,34,30,2.44,4.46,2,17,Campus Hiring,No,1117812
+G15_E00191,44,Male,Married,A/L,Sales,Matara,Intern,5,82153,3.5,5,25,27,1.08,2.11,1,27,Campus Hiring,Yes,985836
+G15_E00243,25,Male,Single,Master,IT,Matara,Intern,4,84710,24.5,2,111,9,4.31,4.27,2,48,Job Portal,Yes,1016520
+G15_E00686,46,Female,Single,Professional Qualification,Sales,Kandy,Permanent,3,128200,9.4,1,60,6,3.67,1.53,3,71,Job Portal,Yes,1538400
+G15_E00177,46,Male,Married,Diploma,Marketing,Kurunegala,Intern,5,222699,2.3,1,10,4,2.89,4.78,1,58,Referral,No,2672388
+G15_E00122,28,Male,Single,Master,Marketing,Negombo,Contract,1,213813,18.3,1,12,8,1.36,3.12,1,55,LinkedIn,No,2565756
+G15_E00352,23,Female,Single,Bachelor,Customer Service,Jaffna,Intern,2,33685,0.3,1,12,24,2.24,3.3,1,18,Campus Hiring,No,404220
+G15_E00246,27,Female,Single,Professional Qualification,Marketing,Matara,Intern,1,34657,8.5,2,23,38,1.72,1.78,1,28,Job Portal,No,415884
+G15_E00694,55,Female,Married,Professional Qualification,Operations,Galle,Contract,4,59905,11.1,5,51,30,4.81,1.45,3,1,LinkedIn,Yes,718860
+G15_E00846,40,Female,Single,Diploma,Marketing,Jaffna,Permanent,3,161824,3.4,1,6,10,2.24,1.95,1,44,Job Portal,No,1941888
+G15_E00563,50,Male,Married,Professional Qualification,,Colombo,Permanent,4,156551,12.5,5,119,1,2.01,1.73,0,89,Referral,No,1878612
+G15_E00894,21,Female,Single,Master,Production,Galle,Intern,1,81767,19.5,3,105,23,1.36,4.92,4,36,Agency,No,981204
+G15_E00656,42,Female,Married,A/L,Marketing,Colombo,Intern,1,69931,6.9,5,73,1,1.49,3.53,2,22,Job Portal,No,839172
+G15_E00031,55,Female,Single,Diploma,Sales,Matara,Intern,1,193588,1.4,5,70,9,2.7,2.39,1,32,Agency,Yes,2323056
+G15_E00853,35,Male,Married,Diploma,HR,Kandy,Contract,5,234142,14.8,2,49,5,4.78,3.45,3,4,Job Portal,No,2809704
+G15_E00282,57,Male,Married,Diploma,Logistics,Colombo,Part-time,2,222615,19,4,21,26,4.37,4.45,4,75,Referral,Yes,2671380
+G15_E00652,48,Female,Single,Diploma,IT,Galle,Contract,4,147512,15.2,5,97,14,4.44,2.19,0,7,LinkedIn,No,1770144
+G15_E00348,46,Male,Married,Master,Marketing,Jaffna,Part-time,4,53229,19,5,77,22,1.51,4.68,4,65,Walk-in,No,638748
+G15_E00699,40,Male,Married,Diploma,Operations,Jaffna,Permanent,3,121845,5.3,2,32,33,3.31,2.1,3,83,Campus Hiring,No,1583985
+G15_E00094,25,Male,Single,Bachelor,IT,Kurunegala,Part-time,5,243926,7.1,5,0,18,1.89,1.59,0,65,Referral,Yes,2927112
+G15_E00424,55,Male,Single,Master,Production,Negombo,Contract,5,116959,8.9,1,96,6,1.82,4.36,1,57,Walk-in,No,1403508
+G15_E00524,22,Male,Married,Master,HR,Galle,Contract,5,247116,20.5,3,6,5,2.72,1.55,2,29,Campus Hiring,No,2965392
+G15_E00019,26,Female,Single,Diploma,Marketing,Kurunegala,Permanent,5,168279,0.6,4,17,30,1.64,1.77,3,11,Agency,No,2019348
+G15_E00638,45,Male,Married,A/L,Customer Service,Kandy,Permanent,4,154987,17.8,5,52,5,4.98,3.53,4,77,Walk-in,No,1859844
+G15_E00114,33,Male,Married,Bachelor,Sales,Colombo,Intern,1,180027,2.2,2,34,36,-2,1.96,0,80,LinkedIn,No,1800270
+G15_E00158,37,Female,Married,Bachelor,Operations,Negombo,Permanent,2,62272,7.8,2,60,38,1.99,1.02,3,75,LinkedIn,No,747264
+G15_E00394,28,Female,Single,Professional Qualification,Marketing,Kandy,Part-time,4,111316,16.9,1,2,23,1.21,2.66,3,78,Job Portal,yes,1335792
+G15_E00245,43,Male,Single,A/L,Marketing,Colombo,Permanent,1,64237,4.3,2,15,11,2.78,1.88,0,63,Job Portal,Yes,770844
+G15_E00362,33,Male,Married,A/L,Marketing,Kandy,Intern,1,207908,6.5,5,49,15,1.05,1.01,3,92,LinkedIn,No,2494896
+G15_E00944,40,Female,Single,Diploma,Finance,Matara,Intern,5,178078,0.8,3,13,23,4.88,4.06,3,5,Campus Hiring,No,1780780
+G15_E00534,42,Female,Single,Master,Marketing,Matara,Contract,1,101940,10.9,5,98,37,1.45,2.75,4,75,Agency,No,1223280
+G15_E00338,34,Female,Single,Bachelor,Operations,Colombo,Part-time,2,88962,20.5,2,103,7,3.02,3.1,1,78,Campus Hiring,Yes,1067544
+G15_E00747,37,Male,Married,Bachelor,Customer Service,Galle,Contract,3,186905,3.5,1,81,16,1.37,2.3,4,74,LinkedIn,Yes,2242860
+G15_E00439,22,Female,Single,A/L,Production,Jaffna,Intern,3,237494,23.5,4,35,27,4.65,1.1,1,47,LinkedIn,Yes,2849928
+G15_E00963,45,Male,Single,A/L,HR,Colombo,Intern,5,60982,10.6,5,11,6,3.63,1.6,3,73,Campus Hiring,Yes,731784
+G15_E00587,41,Female,Married,Professional Qualification,Production,Kandy,Permanent,3,210363,22.3,2,31,12,,2.16,3,29,Walk-in,No,2524356
+G15_E00564,48,Male,Married,Diploma,Finance,Matara,Part-time,1,94763,20,2,35,32,4.69,3.25,4,52,Job Portal,Yes,1137156
+G15_E00199,,Male,Single,Bachelor,Customer Service,Kurunegala,Part-time,3,230801,11.9,4,41,13,2.54,1.12,4,16,Job Portal,No,2769612
+G15_E00102,48,Male,Married,A/L,IT,Colombo,Permanent,5,220413,12.5,4,103,32,1.93,1.86,1,48,Referral,No,2644956
+G15_E00389,36,Female,Single,A/L,Logistics,Colombo,Intern,4,62172,14,5,15,0,1.34,3.4,1,13,Campus Hiring,No,746064
+G15_E00477,50,Male,Married,A/L,HR,Matara,Permanent,4,93883,1.8,4,5,4,1.72,4.65,2,30,Job Portal,No,1126596
+G15_E00597,42,Female,Single,Diploma,IT,Negombo,Permanent,2,238570,11.8,4,4,35,4.66,2.51,0,48,Job Portal,No,2862840
+G15_E00609,41,Male,Single,Diploma,IT,Galle,Intern,5,31105,12.8,4,85,10,1.03,2.27,3,32,Agency,Yes,373260
+G15_E00991,35,Female,Single,A/L,Customer Service,Kurunegala,Intern,5,151498,9.1,1,74,26,3.86,3.1,0,85,Campus Hiring,No,1817976
+G15_E00494,45,Female,Single,Bachelor,Production,Matara,Permanent,2,140348,15.9,1,32,7,1.85,2.83,1,35,Job Portal,No,1684176
+G15_E00648,24,Male,Married,Professional Qualification,IT,Galle,Contract,5,93736,15.1,1,37,10,,1.05,2,73,Agency,No,1124832
+G15_E00527,48,Male,Single,Diploma,Operations,Kandy,Part-time,2,,7.7,4,106,4,1.66,3.91,1,25,LinkedIn,No,
+G15_E00200,36,Female,Single,Master,Sales,Negombo,Permanent,1,169240,21.2,,65,36,1.36,1.91,3,34,Referral,Yes,2030880
+G15_E00024,44,Female,Married,Diploma,IT,Negombo,Permanent,4,123880,10.7,2,108,8,2.61,3.4,2,65,Job Portal,Yes,1486560
+G15_E00229,35,Male,Married,Master,Logistics,Galle,Part-time,5,37355,16.8,4,115,1,4.01,1.72,0,53,Walk-in,No,448260
+G15_E00869,43,Male,Single,A/L,IT,Matara,Part-time,1,47087,16.2,4,19,2,4.16,3.27,0,64,Job Portal,Yes,565044
+G15_E00760,40,Female,Married,Diploma,Marketing,Matara,Permanent,5,106637,2.3,2,107,22,3.52,3.01,3,32,Walk-in,No,1279644
+G15_E00427,22,Female,Single,Diploma,Sales,Colombo,Permanent,2,56762,21,3,2,6,3.11,3.42,2,20,Campus Hiring,Yes,681144
+G15_E00430,59,Male,Single,A/L,Sales,Colombo,Intern,1,122454,23.6,2,86,11,4.37,1.88,1,90,Campus Hiring,No,1469448
+G15_E00272,28,Female,Single,Bachelor,HR,Negombo,Contract,3,81345,17.9,4,102,21,4.93,2.93,1,41,Walk-in,No,976140
+G15_E00532,46,Male,Single,Bachelor,Customer Service,Kurunegala,Part-time,1,94475,6.8,2,85,9,2.14,3.29,0,13,LinkedIn,No,1133700
+G15_E00454,58,Female,Married,Bachelor,Production,Kurunegala,Permanent,1,,19.3,5,2,37,4.11,2.39,0,29,Walk-in,No,
+G15_E00265,50,Male,Single,A/L,Marketing,Jaffna,Permanent,3,212337,17.2,1,106,19,2.34,3.37,3,34,Walk-in,No,2548044
+G15_E00633,35,Male,Married,Diploma,Sales,Galle,Permanent,4,62116,22.8,3,118,18,3.02,1.73,0,93,Job Portal,No,745392
+G15_E00357,54,male ,Married,Diploma,Logistics,Jaffna,Intern,5,161285,11.9,3,40,10,1.18,1.2,0,96,Referral,No,1935420
+G15_E00474,39,Female,Married,Professional Qualification,Marketing,Kandy,Part-time,1,161020,24.5,4,0,21,3.49,3.63,2,26,Walk-in,No,1932240
+G15_E00651,38,Female,Single,Professional Qualification,Marketing,Colombo,Contract,2,102523,7.4,2,71,16,1.76,3.03,0,11,Agency,No,1230276
+G15_E00343,25,Male,Single,A/L,Operations,Galle,Part-time,4,64169,17.6,3,93,12,2.09,4.63,2,79,Agency,No,770028
+G15_E00687,36,Male,Single,Professional Qualification,Customer Service,Jaffna,Intern,2,163042,10.4,4,97,38,2.6,3.67,4,74,Referral,No,1956504
+G15_E00332,20,Male,Married,A/L,Customer Service,Matara,Part-time,4,161649,1.6,3,82,30,4.23,1.56,3,60,Job Portal,No,1939788
+G15_E00403,47,Female,Married,Diploma,Sales,Colombo,Contract,5,63671,10.2,5,97,25,2.03,1.62,1,33,Agency,No,764052
+G15_E00934,,Female,Married,Professional Qualification,Production,Galle,Permanent,5,72786,0.3,4,100,37,3.27,2.17,1,41,Agency,No,873432
+G15_E00373,37,Male,Single,Master,Logistics,Matara,Intern,5,197031,15.2,1,5,32,3.27,1.66,1,4,Referral,No,2364372
+G15_E00977,48,Female,Single,A/L,Operations,Kandy,Contract,4,224698,18.1,4,53,7,2.99,4.21,4,40,Campus Hiring,No,2696376
+G15_E00578,56,Male,Married,Master,Marketing,Matara,Permanent,5,85416,2.9,5,118,16,3.38,3.43,2,89,Job Portal,No,1024992
+G15_E00361,44,male ,Single,Bachelor,Marketing,Galle,Part-time,4,182924,7.7,4,69,24,1.93,2.04,4,39,Job Portal,No,2195088
+G15_E00415,22,Female,Married,Professional Qualification,IT ,Jaffna,Permanent,5,55781,24.5,2,85,8,3.92,3.36,2,21,Agency,No,669372
+G15_E00441,50,Female,Married,Master,Operations,Colombo,Permanent,2,134738,10.3,4,116,3,2.06,3.93,2,94,Walk-in,Yes,1616856
+G15_E00908,46,Female,Single,Master,Production,Galle,Part-time,2,200809,17.9,3,88,29,3.68,4.23,3,52,Job Portal,Yes,2409708
+G15_E00176,31,Female,Single,Bachelor,Sales,Kandy,Part-time,2,154784,24.5,4,50,8,,4.79,0,26,Referral,No,1857408
+G15_E00315,38,Female,Married,Master,Sales,Kurunegala,Permanent,4,,1,4,93,22,4.68,1.98,0,4,Walk-in,Yes,
+G15_E00808,32,Female,Single,A/L,Marketing,Matara,Permanent,4,200613,4,2,9,32,2.01,4.92,3,50,LinkedIn,No,2407356
+G15_E00858,28,Female,Married,Bachelor,Marketing,Kurunegala,Permanent,3,226740,11.9,3,23,37,2.72,3.44,0,38,Campus Hiring,No,2720880
+G15_E00875,21,Male,Married,Diploma,Operations,Negombo,Intern,2,204234,22.1,1,72,19,2.86,2.32,1,88,Job Portal,No,2450808
+G15_E00132,22,Female,Single,A/L,IT,Negombo,Part-time,2,75643,1,5,118,34,3.28,3.37,4,29,Referral,Yes,907716
+G15_E00540,26,Female,Married,Master,Production,Negombo,Contract,2,141843,4.5,3,116,15,1.72,2.31,1,16,Referral,No,1702116
+G15_E00210,60,Male,Married,Diploma,Marketing,Jaffna,Intern,5,229426,2.7,3,18,20,4.38,3.9,1,72,LinkedIn,No,2753112
+G15_E00347,47,Male,Married,A/L,Logistics,Kandy,Contract,1,84530,22.3,4,54,39,4.39,4.08,4,40,Walk-in,No,1014360
+G15_E00592,-3,Male,Married,A/L,Production,Galle,Permanent,1,144648,8.9,4,22,18,2.64,1.46,1,2,Agency,No,1735776
+G15_E00335,55,Female,Married,Professional Qualification,IT ,Negombo,Contract,2,67477,11.7,5,68,26,2.72,1.59,1,2,LinkedIn,Yes,809724
+G15_E00664,50,Female,Single,Master,Sales,Negombo,Intern,4,84164,13.2,5,69,30,2.03,4.46,1,11,Referral,Yes,1009968
+G15_E00345,50,Female,Married,Diploma,Sales,Galle,Contract,2,205182,14.8,5,56,37,4.09,2.53,4,93,Walk-in,No,2462184
+G15_E00962,36,Female,Married,Master,Marketing,Matara,Contract,1,224153,5.4,4,35,3,1.49,4.69,0,70,Campus Hiring,Yes,2689836
+G15_E00007,30,Male,Married,A/L,,Kandy,Intern,2,170022,24.6,5,36,7,1.33,3.55,2,48,Campus Hiring,No,2040264
+G15_E00542,33,Female,Married,Master,Customer Service,Galle,Contract,1,40014,15.8,4,42,3,1.82,1.89,2,18,Job Portal,No,480168
+G15_E00390,,Female,Married,Bachelor,HR,Galle,Intern,4,99440,20.6,3,119,18,4.7,4.56,2,5,LinkedIn,No,1093840
+G15_E00703,38,Male,Married,Master,Operations,Kurunegala,Part-time,2,210200,6.4,,48,9,1.78,1.15,3,93,Job Portal,No,2522400
+G15_E00617,54,Female,Single,Master,IT,Negombo,Part-time,1,207885,21.1,4,102,29,3.23,3.26,4,11,Agency,No,2494620
+G15_E00217,49,Male,Single,Bachelor,Sales,Matara,Intern,2,33116,20.4,1,90,39,1.81,1.38,0,44,Job Portal,No,397392
+G15_E00025,28,Male,Married,Diploma,Marketing,Galle,Permanent,2,30174,1.7,2,102,23,2.86,3.06,4,53,LinkedIn,No,362088
+G15_E00290,22,Male,Married,Master,Sales,Matara,Intern,3,230072,18,4,14,34,2.5,4.84,1,93,LinkedIn,No,2760864
+G15_E00849,24,Male,Single,Master,Customer Service,Jaffna,Permanent,5,92836,18.5,1,45,20,1.02,2.29,3,40,Referral,No,1114032
+G15_E00066,,Male,Married,Professional Qualification,Customer Service,Kandy,Contract,2,123950,15.7,2,89,7,,4.92,2,54,LinkedIn,No,1487400
+G15_E00395,32,Female,Married,Bachelor,IT,Kandy,Part-time,1,41630,13.9,5,109,18,1.03,1.56,4,84,Referral,No,499560
+G15_E00837,45,Female,Single,Professional Qualification,Operations,Kurunegala,Permanent,1,36353,13.3,2,61,12,1.99,4.08,1,89,LinkedIn,No,436236
+G15_E00063,26,Female,Married,Master,Marketing,Matara,Intern,1,169336,18.1,4,54,37,4.39,1.11,4,26,LinkedIn,No,2032032
+G15_E00505,50,Male,Single,Diploma,Customer Service,Negombo,Contract,2,223290,13.1,5,103,26,4.64,4.64,4,93,Job Portal,No,2679480
+G15_E00050,51,Male,Married,A/L,Marketing,Jaffna,Permanent,2,192556,2.9,2,75,9,1.81,1.88,1,15,Agency,No,2310672
+G15_E00695,42,Male,Single,Bachelor,Logistics,Kandy,Part-time,5,74768,13.8,1,108,19,2.07,1.46,0,58,Walk-in,No,897216
+G15_E00782,30,Male,Single,A/L,Marketing,Kandy,Permanent,3,68483,1.9,3,94,26,3.92,1.74,0,63,Referral,No,821796
+G15_E00660,52,Female,Married,Bachelor,Sales,Galle,Part-time,1,187843,4.6,4,109,27,4.45,4.08,0,73,Referral,No,2254116
+G15_E00618,23,Female,Married,A/L,Sales,Kurunegala,Part-time,3,194304,20.6,5,86,23,3.15,4.8,0,62,Agency,Yes,2331648
+G15_E00823,28,Male,Single,Master,HR,Negombo,Permanent,5,194717,21.7,4,83,17,1.6,1.85,2,31,Walk-in,No,2336604
+G15_E00113,40,Female,Single,A/L,Finance,Kurunegala,Permanent,2,175427,14.7,1,26,11,3.49,1.68,0,43,Agency,Yes,2105124
+G15_E00642,34,Female,Married,Professional Qualification,Marketing,Colombo,Contract,3,64969,3.4,3,96,11,4.15,1.29,1,88,Campus Hiring,Yes,779628
+G15_E00414,38,Female,Single,Bachelor,Marketing,Galle,Contract,4,164495,1.6,1,66,20,4.03,3.38,0,68,Job Portal,Yes,1973940
+G15_E00106,53,Male,Single,Professional Qualification,HR,Kandy,Contract,1,164231,3.2,5,86,10,,1.76,0,71,Agency,No,1970772
+G15_E00757,,Male,Single,Bachelor,Sales,Matara,Intern,4,69936,19.1,3,24,1,2.07,3.84,1,18,Walk-in,yes,839232
+G15_E00089,33,Female,Single,A/L,Production,Kurunegala,Intern,1,183087,9.2,9,116,16,3.72,2.24,4,79,Job Portal,No,2197044
+G15_E00377,26,Female,Married,A/L,Production,Kandy,Part-time,3,162568,20.1,1,106,0,4.94,3.54,1,46,Referral,Yes,1950816
+G15_E00304,26,Male,Married,Bachelor,,Negombo,Part-time,3,131016,16.4,3,24,30,3.66,2.58,0,70,Campus Hiring,Yes,1572192
+G15_E00334,,Female,Married,Professional Qualification,Sales,Galle,Permanent,4,78832,1.6,2,28,26,1.29,2.57,1,18,Job Portal,Yes,945984
+G15_E00606,56,Male,Married,Bachelor,Customer Service,Kurunegala,Intern,1,77357,2.4,4,54,15,4.06,2.23,2,34,LinkedIn,Yes,928284
+G15_E00351,27,Male,Married,Master,Finance,Galle,Part-time,3,229235,16.4,3,90,28,3.66,1.82,1,63,LinkedIn,Yes,2750820
+G15_E00141,60,Female,Married,Master,IT,Jaffna,Permanent,5,132214,22.5,5,104,37,2.79,4.4,3,50,LinkedIn,Yes,1586568
+G15_E00329,22,Female,Single,Diploma,IT,Kurunegala,Intern,5,1500000,10.6,5,2,39,1.11,3.88,4,31,Campus Hiring,Yes,18000000
+G15_E00420,24,Female,Married,Diploma,Logistics,Jaffna,Intern,4,137314,7.4,3,98,25,2.5,3.59,1,20,Referral,No,1647768
+G15_E00069,47,Female,Single,Diploma,Customer Service,Colombo,Permanent,4,214926,10.8,3,17,20,3.12,1.97,2,57,Referral,Yes,2579112
+G15_E00112,48,Male,Single,Professional Qualification,Finance,Galle,Permanent,3,189081,6.6,3,74,19,4.7,3.99,2,43,Job Portal,No,2268972
+G15_E00855,53,Female,Single,Professional Qualification,Production,Negombo,Part-time,1,58046,3.8,2,52,29,1.58,4.05,1,37,Job Portal,No,696552
+G15_E00752,44,Male,Married,Bachelor,Sales,Matara,Part-time,2,89872,7.2,1,103,16,2.2,3.56,1,50,Agency,No,1078464
+G15_E00396,59,Male,Single,Bachelor,Production,Colombo,Intern,4,46952,22.2,4,116,15,2.14,3.02,4,1,Job Portal,Yes,563424
+G15_E00276,49,Male,Married,Professional Qualification,Finance,Kandy,Part-time,3,190550,18.9,4,88,28,3.98,1.07,1,75,Job Portal,No,2286600
+G15_E00504,23,Male,Single,Diploma,Finance,Kurunegala,Permanent,5,167580,13.5,4,71,6,1.71,4.99,3,85,Agency,Yes,2010960
+G15_E00288,21,Male,Single,A/L,Finance,Matara,Intern,2,97157,8.1,3,101,13,3.81,3.49,4,5,Walk-in,No,1165884
+G15_E00951,46,Male,Married,Master,Customer Service,Negombo,Part-time,1,60438,7.1,5,8,24,3.25,2.63,2,40,Walk-in,No,725256
+G15_E00998,41,Female,Married,Bachelor,Customer Service,Negombo,Contract,1,32688,1.2,3,88,12,4.63,1.34,3,92,LinkedIn,No,392256
+G15_E00876,48,Male,Single,A/L,,Negombo,Part-time,3,88770,5.3,5,0,18,4.99,2.73,1,34,Walk-in,No,1065240
+G15_E00367,48,Female,Single,Diploma,Customer Service,Colombo,Part-time,2,34638,24,3,3,39,1.75,1.79,1,71,Campus Hiring,No,415656
+G15_E00462,51,Female,Married,Master,Finance,Kurunegala,Contract,1,247350,18.4,3,72,27,1.77,1.79,1,77,Campus Hiring,Yes,2968200
+G15_E00165,31,Female,Single,Master,,Kurunegala,Contract,2,188983,11.7,2,56,11,4.99,1.13,3,61,LinkedIn,Yes,2267796
+G15_E00684,36,Female,Single,Professional Qualification,IT,Negombo,Part-time,2,104897,15.9,4,64,10,4.84,1.96,1,66,Job Portal,yes,1258764
+G15_E00713,50,Female,Single,A/L,IT ,Kurunegala,Contract,5,48140,16.4,1,56,31,3.2,3.55,3,22,LinkedIn,No,577680
+G15_E00310,40,Male,Married,A/L,Operations,Matara,Intern,2,206446,9.1,1,46,8,4.53,4.96,3,3,Walk-in,No,2477352
+G15_E00043,34,Female,Married,Diploma,Logistics,Kandy,Contract,5,72475,3.4,5,1,6,1.31,3.13,1,77,Job Portal,Yes,869700
+G15_E00738,50,Male,Single,Professional Qualification,Finance,Negombo,Contract,5,57825,13.4,1,23,9,2.72,4.64,1,6,Referral,Yes,693900
+G15_E00300,46,Male,Single,A/L,Finance,Galle,Contract,3,,22.7,1,104,31,1.05,1.41,4,48,LinkedIn,No,
+G15_E00706,25,Male,Single,A/L,Marketing,Matara,Permanent,4,68842,4.6,5,25,27,2.47,1.07,2,50,Campus Hiring,No,826104
+G15_E00149,44,Female,Single,A/L,HR,Galle,Part-time,5,164558,6.7,1,86,30,2.95,3.65,1,17,Agency,No,1974696
+G15_E00012,59,Male,Single,Bachelor,Finance,Jaffna,Intern,5,89864,3.2,4,112,29,1.89,1.02,1,80,Walk-in,No,1078368
+G15_E00383,47,Male,Single,Diploma,HR,Negombo,Part-time,4,76499,22.1,2,93,14,3.8,2.24,4,68,Campus Hiring,No,917988
+G15_E00558,32,Male,Single,Diploma,Finance,Matara,Permanent,1,52358,11.3,2,3,6,3.86,4.12,0,86,Referral,No,628296
+G15_E00635,35,Male,Married,Bachelor,Sales,Colombo,Permanent,5,40308,6.7,3,49,39,1.83,3.07,0,11,Agency,No,483696
+G15_E00733,35,Female,Married,Bachelor,IT,Kandy,Contract,5,111277,15.8,,0,10,2.78,4.92,2,83,Campus Hiring,No,1335324
+G15_E00692,47,Male,Married,Master,Sales,Kurunegala,Permanent,2,208449,9.4,3,58,22,4.64,4.8,2,48,Campus Hiring,No,2501388
+G15_E00744,55,Female,Single,Diploma,Marketing,Matara,Contract,2,79383,8,1,84,21,4.56,4.37,1,49,Referral,Yes,952596
+G15_E00863,49,Female,Single,Diploma,Operations,Colombo,Contract,5,230419,13,5,13,14,3.57,1.65,1,58,Agency,No,2765028
+G15_E00805,46,Male,Single,Professional Qualification,Customer Service,Kurunegala,Intern,5,53427,18.9,3,72,9,1.89,3.24,2,57,Campus Hiring,No,641124
+G15_E00105,27,Female,Single,A/L,Customer Service,Galle,Part-time,4,225960,1.6,4,3,7,3.44,1.2,0,61,LinkedIn,Yes,2711520
+G15_E00258,53,Female,Single,Professional Qualification,Marketing,Negombo,Contract,3,,6.9,1,29,37,3.67,4.1,4,46,Job Portal,No,
+G15_E00936,59,Female,Married,Professional Qualification,IT,Jaffna,Contract,1,183555,2.7,4,14,7,3.4,1.78,0,73,Agency,Yes,2202660
+G15_E00647,52,Male,Married,Bachelor,Sales,Colombo,Permanent,5,100913,10.9,3,101,25,2.17,2.98,3,43,Walk-in,No,1110043
+G15_E00735,34,Female,Single,Diploma,Customer Service,Colombo,Permanent,3,214526,19.6,1,40,2,2.16,4.72,3,94,Campus Hiring,No,2574312
+G15_E00372,39,Female,Single,Master,Operations,Kandy,Contract,3,234216,19.4,1,76,33,3.46,1.95,2,82,LinkedIn,No,2810592
+G15_E00775,56,Male,Single,A/L,Operations,Kandy,Part-time,1,47576,4.2,5,95,3,1.43,2.66,4,38,Referral,No,570912
+G15_E00011,36,Female,Single,Master,Operations,Matara,Permanent,3,208864,11.9,4,73,2,2.62,4,2,60,Referral,No,2506368
+G15_E00128,56,Female,Married,A/L,Finance,Galle,Part-time,3,195197,18.5,1,4,34,1.74,4.31,3,25,Campus Hiring,Yes,2342364
+G15_E00418,23,Female,Married,A/L,HR,Kandy,Contract,3,150653,19.6,2,113,28,3.55,4.93,4,56,Referral,No,1807836
+G15_E00518,48,Female,Single,Master,Marketing,Matara,Contract,4,218848,17.1,2,92,39,4.17,3.65,4,73,LinkedIn,yes,2626176
+G15_E00937,48,Female,Single,Bachelor,Logistics,Kandy,Contract,1,81769,8.7,2,29,30,3.05,4.05,3,60,LinkedIn,No,981228
+G15_E00041,20,Male,Single,A/L,Sales,Kurunegala,Contract,2,126041,23.6,3,109,36,2.97,2.78,1,83,Job Portal,No,1512492
+G15_E00562,39,Female,Single,A/L,IT,Colombo,Part-time,1,50109,11,4,47,29,4.97,3.66,1,0,Walk-in,No,601308
+G15_E00101,57,Female,Married,Bachelor,Customer Service,Negombo,Contract,5,56463,14.1,1,97,28,3.09,4.45,0,33,Referral,No,677556
+G15_E00337,59,Male,Single,Master,HR,Kurunegala,Permanent,2,195160,12.2,3,11,35,1.54,4.12,2,19,Campus Hiring,No,2341920
+G15_E00720,53,male ,Single,Bachelor,Production,Negombo,Contract,3,109411,12,4,13,6,4.84,2.59,0,20,Agency,Yes,1312932
+G15_E00889,21,Female,Single,A/L,IT,Jaffna,Part-time,4,55646,3.7,2,109,6,4.9,4.55,4,6,Campus Hiring,Yes,667752
+G15_E00895,56,Female,Single,Master,Finance,Jaffna,Part-time,4,64779,5.6,5,100,17,2.84,1.85,2,10,Referral,No,777348
+G15_E00669,57,Male,Married,A/L,Marketing,Jaffna,Intern,5,122152,18.9,5,74,27,3.28,1.93,2,69,LinkedIn,No,1465824
+G15_E00716,20,Female,Single,Bachelor,Operations,Matara,Intern,5,189858,19.1,1,1,38,4.47,4.47,0,62,Campus Hiring,No,2278296
+G15_E00828,40,Female,Single,A/L,IT,Negombo,Contract,4,134602,20.6,4,30,10,3.68,2.63,2,53,Campus Hiring,yes,1615224
+G15_E00879,31,Female,Married,Bachelor,Production,Kurunegala,Contract,4,169164,20.6,4,50,31,2.95,4.76,3,99,Walk-in,Yes,2029968
+G15_E00234,29,Female,Single,Professional Qualification,HR,Kurunegala,Intern,3,102519,14.5,3,103,27,1.6,1.71,0,67,Walk-in,No,1230228
+G15_E00675,53,Male,Single,Professional Qualification,Production,Matara,Part-time,4,164707,6.9,3,14,18,3.46,1.26,4,16,Walk-in,No,1976484
+G15_E00090,54,Female,Single,A/L,Operations,Jaffna,Part-time,1,42773,20.4,4,14,7,4.55,1.28,2,11,LinkedIn,No,513276
+G15_E00671,57,Male,Single,Professional Qualification,Marketing,Galle,Permanent,2,91360,2.6,4,68,15,4.97,1.22,1,72,Referral,No,1096320
+G15_E00056,39,Female,Married,A/L,HR,Negombo,Contract,5,195668,14.6,5,65,2,4.21,2.31,0,72,Referral,No,2348016
+G15_E00302,42,Male,Single,Professional Qualification,HR,Colombo,Part-time,1,55680,20.3,3,53,23,2.52,3.15,1,19,Campus Hiring,No,668160
+G15_E00794,42,Female,Single,Professional Qualification,Customer Service,Galle,Intern,2,218333,14,1,82,24,2.5,4.75,2,45,Walk-in,No,2619996
+G15_E00044,32,Male,Married,Diploma,Operations,Colombo,Permanent,1,146113,10.8,5,85,28,4.7,4.55,2,55,LinkedIn,Yes,1753356
+G15_E00489,42,Male,Married,Diploma,Sales,Matara,Part-time,3,45634,16.3,2,59,30,2.48,2.98,2,21,LinkedIn,Yes,547608
+G15_E00015,27,Male,Married,A/L,Logistics,Negombo,Contract,3,212959,22.1,3,54,9,1.89,3.01,0,4,Walk-in,Yes,2555508
+G15_E00861,39,Male,Single,A/L,Logistics,Jaffna,Part-time,2,40551,10.6,3,54,9,3.93,1.54,0,26,Campus Hiring,Yes,486612
+G15_E00286,,Male,Married,Bachelor,HR,Kurunegala,Intern,4,229923,23.1,3,73,7,2.96,1.04,3,85,Agency,No,2759076
+G15_E00947,44,Male,Single,Diploma,Finance,Kurunegala,permanent ,5,175439,2.9,2,67,7,4.21,2.12,2,51,LinkedIn,No,2105268
+G15_E00701,33,Male,Married,Professional Qualification,Logistics,Galle,Part-time,1,68479,15.7,2,68,9,3.8,2.17,0,29,LinkedIn,No,821748
+G15_E00143,20,Male,Single,Master,Logistics,Kandy,Intern,3,207685,12.9,5,13,1,4.73,4.42,2,18,Job Portal,No,2492220
+G15_E00259,31,Male,Single,Diploma,IT,Jaffna,Permanent,2,118955,5.3,4,0,29,1,2.86,4,34,Walk-in,No,1427460
+G15_E00359,59,Male,Single,A/L,Marketing,Negombo,Contract,2,192409,1.3,5,118,38,2.2,2.99,3,32,Agency,No,2308908
+G15_E00204,56,Male,Married,A/L,Logistics,Negombo,Part-time,2,149509,4,4,19,22,2.04,3.28,2,13,Job Portal,No,1794108
+G15_E00455,26,Female,Married,Professional Qualification,Marketing,Kurunegala,Part-time,3,200411,22.3,1,78,18,4.23,4.69,0,36,Job Portal,Yes,2404932
+G15_E00178,30,Female,Married,Bachelor,HR,Colombo,Part-time,5,208012,20,2,16,39,3.12,2.88,1,34,Campus Hiring,Yes,2496144
+G15_E00437,40,Male,Married,A/L,HR,Negombo,Part-time,4,155887,20.8,4,86,3,4.8,2.34,0,16,Job Portal,No,1870644
+G15_E00117,26,Female,Married,A/L,HR,Kurunegala,Part-time,1,238826,2.7,5,19,19,2.29,4.73,2,17,Referral,Yes,2865912
+G15_E00586,33,Female,Single,A/L,Production,Galle,Contract,5,102042,24.7,3,28,26,1.46,4.22,3,36,Walk-in,No,1224504
+G15_E00284,46,Female,Single,Professional Qualification,IT,Jaffna,Permanent,3,181628,0.3,4,53,11,3.81,3.75,4,23,Job Portal,Yes,2179536
+G15_E00027,49,Male,Married,A/L,Finance,Colombo,Intern,2,207246,0.7,3,99,18,3.63,3.51,3,21,Job Portal,Yes,2486952
+G15_E00657,53,Female,Married,Diploma,Finance,Galle,Part-time,1,218814,21.1,3,17,27,2.85,3.13,4,37,Job Portal,No,2625768
+G15_E00201,27,Male,Married,Master,Operations,Colombo,Intern,3,83806,4.8,2,10,30,3.82,4.9,2,42,Campus Hiring,No,1005672
+G15_E00500,58,Male,Married,Bachelor,Production,Colombo,Contract,5,114037,5.5,5,69,10,4.66,4.76,4,33,Agency,No,1368444
+G15_E00219,56,Female,Married,Professional Qualification,Finance,Colombo,Contract,1,192311,5.9,2,3,18,4.26,3.18,1,32,Walk-in,No,2307732
+G15_E00292,35,Male,Single,Master,Finance,Kandy,Intern,1,31690,22.2,4,98,14,1.75,4.4,4,65,LinkedIn,No,380280
+G15_E00054,25,Female,Single,Diploma,Sales,Kandy,Intern,5,155507,10.2,4,64,23,4.37,4.69,0,71,Campus Hiring,No,1866084
+G15_E00466,49,Female,Single,Master,Production,Colombo,Contract,1,197274,10.1,3,84,16,3.95,4.5,0,90,Agency,Yes,2367288
+G15_E00274,43,Female,Married,Professional Qualification,Sales,Colombo,Permanent,2,70455,14.6,1,103,11,3.56,3.93,4,84,Walk-in,No,845460
+G15_E00848,49,Male,Married,A/L,HR,Matara,Permanent,2,47347,15.7,2,54,11,4.8,2.08,4,41,Referral,No,568164
+G15_E00465,22,Female,Single,A/L,Production,Matara,Part-time,1,223473,6.2,3,112,12,3.37,4.32,4,30,LinkedIn,No,2681676
+G15_E00436,39,Male,Single,Master,Marketing,Matara,Contract,5,112374,16.9,2,87,0,2.53,2.87,4,27,Campus Hiring,Yes,1348488
+G15_E00048,21,Female,Married,Master,Marketing,Kandy,Contract,5,117992,18.5,1,9,9,3.87,1.64,1,93,Job Portal,Yes,1415904
+G15_E00982,27,Male,Married,Diploma,HR,Kandy,Permanent,1,71610,18.8,1,108,1,4.4,3.6,0,30,LinkedIn,Yes,859320
+G15_E00552,58,Female,Single,Bachelor,Production,Jaffna,Permanent,5,34651,18.1,3,27,21,1.61,4.21,3,83,Walk-in,No,415812
+G15_E00994,45,Female,Single,Master,Marketing,Galle,Part-time,5,248278,2.5,2,33,38,2.11,4.18,0,59,Agency,Yes,2979336
+G15_E00726,31,Female,Single,A/L,HR,Colombo,Part-time,3,241972,20.6,3,109,13,3.45,3.28,1,51,LinkedIn,Yes,2903664
+G15_E00514,52,Female,Single,Diploma,Sales,Galle,Permanent,3,60723,4.6,1,66,27,3.16,3.11,3,96,Agency,No,728676
+G15_E00404,25,Male,Married,Bachelor,Sales,Kurunegala,Contract,3,221199,20.5,2,70,22,3.82,2.57,1,70,Job Portal,Yes,2654388
+G15_E00479,51,Female,Single,A/L,,Kandy,Part-time,5,61899,5.9,3,16,33,1.61,4.71,0,13,Job Portal,Yes,742788
+G15_E00978,32,Male,Single,Master,IT,Negombo,Permanent,1,228632,24.1,4,82,4,4.53,3.97,2,57,Agency,No,2743584
+G15_E00750,48,Female,Single,Diploma,Sales,Negombo,Permanent,3,135971,6.5,2,68,22,1.65,3.53,2,1,Agency,No,1631652
+G15_E00280,21,Female,Single,Professional Qualification,Sales,Kurunegala,Contract,2,156686,8,4,110,2,4.42,4.15,3,25,Agency,No,1880232
+G15_E00821,42,Male,Married,Master,HR,Colombo,Intern,5,247477,8.5,3,93,20,2.82,2.99,2,43,Agency,No,2969724
+G15_E00547,36,Female,Married,Bachelor,Operations,Jaffna,Permanent,2,,4.7,3,27,21,2.93,3.4,2,19,Referral,No,
+G15_E00742,48,Male,Married,Master,IT,Colombo,Permanent,5,240218,5.5,,62,1,1.13,1.3,3,39,Referral,Yes,2882616
+G15_E00938,41,Male,Single,Diploma,Operations,Kurunegala,Permanent,2,67370,23.2,1,105,27,4.84,2.52,2,81,Referral,No,808440
+G15_E00163,50,Female,Married,Bachelor,Logistics,Kurunegala,Intern,1,125415,10.1,1,106,19,2.06,4.57,1,28,Campus Hiring,Yes,1504980
+G15_E00850,36,Female,Married,Diploma,Marketing,Jaffna,permanent ,3,57806,2.7,5,16,37,1.83,2.96,0,87,Campus Hiring,No,693672
+G15_E00868,38,Male,Single,Bachelor,IT,Jaffna,Permanent,4,121890,23.1,4,22,4,1.42,2.34,0,37,Job Portal,No,1462680
+G15_E00845,46,Female,Married,Master,Operations,Negombo,Intern,4,233481,9.4,1,4,11,2.08,2.93,1,11,Campus Hiring,Yes,2801772
+G15_E00803,53,Female,Single,Master,Production,Colombo,Part-time,3,151456,3.7,2,14,2,3.64,3.4,1,73,Campus Hiring,No,1817472
+G15_E00767,35,Male,Married,Diploma,IT,Jaffna,Intern,3,231698,19.2,3,68,39,3.99,3.69,1,88,Referral,No,2780376
+G15_E00444,33,Male,Married,A/L,IT ,Kandy,Permanent,3,204033,18.7,1,39,19,2.57,3.77,0,80,Campus Hiring,No,2448396
+G15_E00450,40,Male,Married,A/L,HR,Jaffna,Part-time,2,,10.1,2,10,2,4.44,3.23,1,40,Campus Hiring,No,
+G15_E00966,54,Female,Married,Bachelor,Operations,Negombo,Permanent,2,125685,13.9,4,9,18,1.22,1.64,0,30,Referral,No,1508220
+G15_E00047,51,Male,Single,Master,Production,Matara,Permanent,2,65212,14.7,2,85,21,1.43,1.47,1,16,Job Portal,No,782544
+G15_E00862,39,Female,Single,A/L,,Matara,Intern,4,179423,4.9,5,99,0,4.88,3.97,0,81,Walk-in,Yes,2153076
+G15_E00725,28,Male,Married,A/L,Sales,Matara,Part-time,2,32119,3,2,1,14,1.31,2.66,2,67,Walk-in,No,385428
+G15_E00093,40,Female,Single,A/L,Sales,Jaffna,Intern,3,123950,11.2,3,87,2,4.23,3.15,2,12,Campus Hiring,No,1487400
+G15_E00464,44,Male,Single,Bachelor,HR,Kurunegala,Part-time,3,230127,8.8,5,74,2,2.23,3.94,2,43,Campus Hiring,No,2761524
+G15_E00898,45,Male,Married,Bachelor,Sales,Matara,Intern,2,164871,18.6,1,96,34,2.72,1.25,3,82,Walk-in,Yes,1978452
+G15_E00582,41,Male,Single,A/L,Logistics,Matara,Contract,5,79723,12.1,4,109,9,1.48,3.54,2,35,Walk-in,No,956676
+G15_E00228,25,Female,Single,A/L,Logistics,Kandy,Permanent,4,219041,4.8,2,19,36,3.67,2,1,62,Agency,No,2628492
+G15_E00659,42,Female,Married,Bachelor,Marketing,Kurunegala,Contract,5,191461,11.5,4,66,34,1.64,1.38,4,52,Job Portal,No,2297532
+G15_E00115,20,Female,Single,Bachelor,Production,Negombo,Contract,3,158486,20.6,5,63,28,1.87,2,0,41,Walk-in,No,1901832
+G15_E00598,54,Female,Married,Bachelor,Logistics,Galle,Contract,4,153432,20.9,3,107,28,3.98,2.99,1,10,Referral,Yes,1841184
+G15_E00382,31,Female,Single,Professional Qualification,Marketing,Jaffna,Contract,3,233137,17.6,2,44,29,2.41,2.3,1,5,LinkedIn,No,2797644
+G15_E00316,31,Female,Married,Bachelor,Sales,Galle,Contract,5,152356,0.7,,20,31,3.75,4.89,3,62,Agency,No,1828272
+G15_E00698,20,Female,Single,A/L,Sales,Kurunegala,Part-time,3,83424,16.6,4,73,24,3.18,3.01,3,66,Walk-in,No,1001088
+G15_E00529,27,Male,Single,Diploma,IT,Negombo,Permanent,1,61998,7.5,2,112,27,1.59,4.01,0,77,Referral,Yes,743976
+G15_E00413,43,Female,Single,Diploma,Marketing,Kandy,Part-time,1,248239,20.1,5,35,24,3.12,2.47,2,48,Agency,No,2978868
+G15_E00795,58,Male,Married,Bachelor,Logistics,Galle,Intern,1,155698,21.5,1,113,11,3.98,3.35,0,1,LinkedIn,No,1868376
+G15_E00878,44,Female,Single,A/L,Operations,Kurunegala,Intern,3,177369,20,5,104,39,3.65,2.38,4,21,Walk-in,No,2128428
+G15_E00472,57,Female,Single,Bachelor,Customer Service,Negombo,Intern,1,96870,15.3,1,57,16,3.26,3.15,2,71,Agency,No,1162440
+G15_E00777,55,Male,Single,A/L,Production,Matara,Part-time,5,244816,18.7,5,40,14,4.07,4.24,1,0,Referral,Yes,2937792
+G15_E00296,30,Female,Married,Diploma,Finance,Kandy,Contract,5,161970,10.1,2,76,35,1.24,4.88,2,53,LinkedIn,Yes,1943640
+G15_E00073,30,Male,Single,Professional Qualification,Finance,Kandy,Part-time,3,30217,23.3,2,106,29,3.64,2.94,4,56,Walk-in,No,362604
+G15_E00711,43,Male,Single,Professional Qualification,Customer Service,Jaffna,Part-time,1,245964,23.4,2,61,31,2.63,2.2,3,28,Agency,Yes,2951568
+G15_E00376,44,Female,Single,Diploma,Logistics,Matara,Contract,4,242729,8.5,3,19,25,2.04,1.37,4,77,Agency,No,2912748
+G15_E00169,47,Male,Married,Master,Finance,Kandy,Contract,2,100983,4,3,30,18,4.94,3.68,2,27,Walk-in,Yes,1211796
+G15_E00241,55,Female,Single,Master,Operations,Negombo,Contract,2,108855,19.8,2,115,13,3.54,4.04,3,1,Job Portal,Yes,1306260
+G15_E00940,30,Male,Married,A/L,Finance,Galle,Contract,2,32804,3.4,3,73,5,2.98,4.46,1,37,Job Portal,No,393648
+G15_E00508,30,Female,Married,Bachelor,HR,Negombo,Part-time,1,56840,17,1,109,10,3.67,3.76,4,99,Referral,Yes,682080
+G15_E00907,44,Male,Married,Master,Finance,Negombo,Contract,2,108825,10.7,1,27,7,3.38,2.01,1,10,LinkedIn,No,1305900
+G15_E00307,31,Male,Married,Diploma,Sales,Galle,Intern,3,149652,21.8,1,111,30,3.99,1.55,0,49,Campus Hiring,No,1795824
+G15_E00216,46,Male,Married,Bachelor,Customer Service,Negombo,Contract,2,42423,10.5,2,80,12,3.46,3.15,4,53,Walk-in,No,551499
+G15_E00410,32,Female,Married,Professional Qualification,Sales,Negombo,Part-time,1,159857,17.9,3,6,8,2.6,3.2,4,73,Agency,No,1758427
+G15_E00088,51,Female,Married,Diploma,Production,Matara,Part-time,3,163568,20.7,2,1,26,3.17,3.97,4,71,Job Portal,No,1962816
+G15_E00045,31,Female,Married,Bachelor,Logistics,Galle,Intern,5,104187,2.6,5,98,18,3.87,1.15,4,26,Job Portal,Yes,1250244
+G15_E00156,49,Male,Married,Professional Qualification,Finance,Kandy,Intern,1,226929,4.3,4,77,14,4.53,1.16,2,36,Job Portal,No,2723148
+G15_E00568,54,Female,Single,Bachelor,IT,Matara,Intern,1,223062,8.4,5,9,0,4.89,2.37,3,42,Walk-in,No,2676744
+G15_E00546,26,Female,Married,A/L,Operations,Matara,Intern,3,121227,22.6,2,106,35,1.37,3.21,1,28,Walk-in,No,1454724
+G15_E00086,35,Female,Married,A/L,Finance,Kandy,Permanent,4,238305,24.1,3,99,23,2.08,2.61,2,80,Job Portal,Yes,2859660
+G15_E00252,59,Female,Single,Master,IT,Matara,Intern,1,180648,18.4,2,106,19,3.15,2.68,3,23,Referral,No,2167776
+G15_E00655,47,Male,Married,Professional Qualification,Sales,Colombo,Permanent,3,122216,2.5,1,63,20,3.31,4.96,3,33,Agency,No,1466592
+G15_E00126,32,Female,Single,Bachelor,Customer Service,Negombo,Part-time,2,132457,4.7,3,38,0,3.49,3.17,1,78,Job Portal,Yes,1589484
+G15_E00906,34,Male,Married,Professional Qualification,,Matara,Part-time,5,146043,16.5,,22,24,4.19,1.54,0,75,Job Portal,No,1752516
+G15_E00260,20,Male,Single,Professional Qualification,Sales,Colombo,Part-time,2,150080,13.2,3,105,12,3.33,4.06,3,81,Walk-in,Yes,1800960
+G15_E00730,51,Female,Single,Master,Customer Service,Jaffna,Part-time,5,212980,11.8,2,52,25,3.11,1.02,4,81,Job Portal,No,2555760
+G15_E00407,28,Female,Single,Bachelor,Finance,Kandy,Permanent,5,190188,15.2,2,70,33,4.43,2.31,0,28,LinkedIn,No,2282256
+G15_E00193,33,Male,Married,Bachelor,,Kurunegala,Contract,3,195317,10.1,2,43,33,2.79,4.2,1,60,Job Portal,Yes,2343804
+G15_E00551,54,Female,Single,Professional Qualification,Production,Colombo,Intern,4,147194,1,5,34,6,2.47,4.85,1,91,Referral,Yes,1766328
+G15_E00035,24,Male,Married,A/L,Sales,Negombo,Contract,5,198456,8.7,5,83,27,1.55,3.44,2,53,Referral,Yes,2381472
+G15_E00549,58,Female,Married,Diploma,Sales,Matara,Contract,5,213577,7.2,4,2,22,2.42,1.46,3,14,LinkedIn,Yes,2562924
+G15_E00223,28,Male,Single,Master,HR,Kandy,Intern,1,160864,0.3,1,51,25,,4.26,3,30,Referral,Yes,1930368
+G15_E00385,47,Female,Married,Bachelor,Sales,Negombo,Contract,1,226153,14.7,1,66,32,1.62,2.73,3,18,Job Portal,No,2713836
+G15_E00336,41,Male,Single,A/L,Logistics,Kandy,Intern,2,92075,13.4,3,53,7,1.35,2.21,0,76,Agency,Yes,1104900
+G15_E00969,54,Male,Single,A/L,Sales,Jaffna,Intern,4,215759,17.6,5,70,37,4.6,3.64,2,47,Agency,Yes,2589108
+G15_E00920,42,Female,Married,Diploma,IT,Colombo,Intern,3,154214,9.7,1,119,29,1.3,4.31,4,13,Job Portal,No,1850568
+G15_E00668,59,Male,Single,Master,HR,Galle,Part-time,1,132910,18.3,5,115,30,4.45,1.79,0,34,LinkedIn,No,1594920
+G15_E00813,57,Female,Single,Professional Qualification,IT,Jaffna,Contract,3,92360,21.8,5,79,18,2.61,4.9,2,69,Campus Hiring,No,1108320
+G15_E00206,50,Female,Single,Diploma,Logistics,Kandy,Permanent,4,80689,14.5,5,87,1,3.85,2.16,1,42,LinkedIn,No,968268
+G15_E00311,29,Male,Married,A/L,Sales,Negombo,Intern,5,218020,5.5,,76,19,1.71,2.52,2,40,Campus Hiring,Yes,2616240
+G15_E00584,30,Male,Married,A/L,Customer Service,Negombo,Intern,5,70643,13.6,3,65,37,2.41,3.84,0,43,LinkedIn,Yes,847716
+G15_E00975,53,Male,Married,Master,Sales,Colombo,Contract,4,124780,20.9,5,90,9,4.98,4.87,0,0,LinkedIn,Yes,1497360
+G15_E00294,29,Female,Married,Master,HR,Kurunegala,permanent ,3,192357,5.2,2,37,23,2.87,3.26,1,22,Agency,Yes,2308284
+G15_E00081,33,Female,Single,A/L,IT,Kurunegala,Permanent,1,119815,12.2,5,60,9,4.62,3.75,1,89,Referral,Yes,1437780
+G15_E00748,22,Male,Married,Master,Production,Matara,Intern,3,148687,15,3,104,9,2,3.68,2,27,Job Portal,Yes,1784244
+G15_E00559,54,Female,Single,Diploma,Marketing,Negombo,Permanent,4,194176,23.5,5,21,14,4.65,2.52,1,91,LinkedIn,No,2330112
+G15_E00136,28,Female,Married,Professional Qualification,HR,Galle,Intern,3,117363,20,1,25,30,1.79,3.64,2,32,LinkedIn,Yes,1408356
+G15_E00561,32,Male,Single,Bachelor,Finance,Jaffna,Permanent,2,99469,14.2,4,114,5,4.73,3.3,0,29,LinkedIn,No,1193628
+G15_E00279,42,Female,Married,Bachelor,Customer Service,Galle,Permanent,4,215714,6,4,109,35,4.54,1.32,1,95,LinkedIn,No,2588568
+G15_E00242,22,Male,Married,Master,Marketing,Jaffna,Contract,2,71001,24,2,46,34,2.01,4.06,3,94,LinkedIn,No,852012
+G15_E00326,38,Female,Single,Master,Logistics,Negombo,permanent ,2,116673,22.9,1,78,32,2.67,3.62,2,91,Campus Hiring,Yes,1400076
+G15_E00623,21,Female,Single,Professional Qualification,Sales,Negombo,Permanent,3,220867,18.6,1,98,26,1.31,4.61,4,15,Referral,No,2650404
+G15_E00837,45,Female,Single,Professional Qualification,Operations,Kurunegala,Permanent,1,36353,13.3,2,61,12,1.99,4.08,1,89,LinkedIn,No,436236
+G15_E00741,34,Female,Single,Bachelor,Customer Service,Negombo,Contract,5,63411,17.2,2,43,33,4.83,3.02,1,12,Campus Hiring,No,760932
+G15_E00104,40,Male,Married,Master,Marketing,Galle,Permanent,5,97862,15.5,5,7,36,2.19,3.1,0,77,LinkedIn,Yes,1174344
+G15_E00993,40,Male,Single,A/L,Operations,Kurunegala,Part-time,1,81726,15,2,68,18,4.77,1.26,0,51,Referral,No,980712
+G15_E00605,39,Male,Single,Diploma,Finance,Colombo,Part-time,5,,11.3,5,76,34,2.52,4.57,1,59,Agency,No,
+G15_E00753,38,Male,Married,Bachelor,IT,Negombo,Permanent,2,124245,17.5,4,67,18,3.48,3.3,2,99,Agency,No,1490940
+G15_E00555,28,Male,Married,Diploma,Sales,Negombo,permanent ,2,95038,23.5,,108,28,3.39,2.88,0,20,LinkedIn,No,1140456
+G15_E00287,56,Male,Single,A/L,HR,Kandy,Intern,4,97284,8.3,5,66,24,3.35,2.91,3,4,LinkedIn,No,1167408
+G15_E00644,35,Female,Single,Diploma,Sales,Jaffna,Permanent,3,73449,3.1,4,42,20,2.12,2.3,0,65,Agency,No,881388
+G15_E00588,29,Female,Married,Bachelor,HR,Kandy,Part-time,4,206703,11,4,76,22,2.68,3.42,2,76,Job Portal,Yes,2480436
+G15_E00187,,Male,Married,Master,HR,Jaffna,Contract,1,156131,23.5,1,99,39,1.15,4.45,2,7,Walk-in,No,1873572
+G15_E00646,31,Male,Married,Professional Qualification,Finance,Negombo,Intern,1,192051,9.3,3,49,38,1.52,1.91,0,64,Referral,No,2304612
+G15_E00873,59,Male,Single,Professional Qualification,Sales,Kurunegala,Part-time,5,142805,1.8,5,114,28,4.9,4.56,1,53,Agency,No,1713660
+G15_E00209,32,Female,Married,Professional Qualification,Finance,Colombo,Permanent,2,53883,21.3,5,5,21,3.42,2.86,4,17,Job Portal,Yes,646596
+G15_E00770,34,Male,Married,Diploma,Marketing,Kurunegala,Contract,2,31482,7,5,118,13,4.76,4.13,2,29,LinkedIn,Yes,377784
+G15_E00267,31,Female,Married,Diploma,Logistics,Kandy,Contract,2,242616,19.9,4,64,1,2.67,1.8,0,4,Walk-in,Yes,2911392
+G15_E00512,29,Female,Married,Professional Qualification,Operations,Colombo,Contract,5,32072,21.1,5,47,38,4.53,2.12,2,14,Walk-in,No,384864
+G15_E00840,28,Male,Single,A/L,HR,Kurunegala,Intern,2,128884,2.5,3,105,30,,3.7,3,66,Walk-in,No,1546608
+G15_E00946,31,Male,Married,Bachelor,Logistics,Galle,Contract,3,240445,9.6,2,99,12,4.16,1.52,0,52,Agency,No,2885340
+G15_E00509,22,Female,Single,Bachelor,Sales,Matara,Part-time,1,201916,12.2,5,40,1,4.15,4.92,4,87,LinkedIn,No,2422992
+G15_E00030,28,Female,Single,Master,Finance,Kurunegala,Permanent,1,138901,1.7,1,83,11,4.63,3.64,2,92,Walk-in,No,1666812
+G15_E00581,52,Male,Single,Master,Production,Jaffna,Part-time,3,73909,7.7,5,107,18,2.45,1.45,4,1,Walk-in,Yes,886908
+G15_E00314,32,Female,Single,Professional Qualification,Customer Service,Jaffna,Part-time,5,100744,0.8,3,82,7,1.65,3.11,1,19,Walk-in,No,1208928
+G15_E00453,51,Male,Married,Diploma,IT,Matara,Intern,3,82792,5.3,,100,11,4.89,4.83,2,40,Walk-in,No,993504
+G15_E00502,45,Female,Single,Professional Qualification,Customer Service,Matara,permanent ,2,225805,22.2,1,95,37,4.27,4.8,3,37,Campus Hiring,Yes,2709660
+G15_E00493,46,Female,Married,Master,IT,Kandy,Part-time,2,239961,22.7,4,35,12,3.09,2.42,0,45,Agency,No,2879532
+G15_E00408,43,Female,Married,Master,HR,Colombo,Permanent,5,158478,12.8,5,50,34,2.03,4.4,1,70,Referral,No,1901736
+G15_E00599,46,Male,Single,A/L,Finance,Jaffna,Part-time,1,109417,22.1,3,33,34,2.86,1.22,1,16,Walk-in,No,1313004
+G15_E00745,25,Female,Married,Diploma,IT,Jaffna,Intern,3,94160,7.6,3,40,11,3.22,2.24,1,14,Campus Hiring,Yes,1129920
+G15_E00689,51,Female,Single,A/L,Operations,Colombo,Contract,4,193221,6.1,2,70,26,2.47,3.78,4,71,Agency,No,2318652
+G15_E00557,30,Male,Single,Bachelor,Logistics,Colombo,Contract,3,184063,0.5,4,40,4,4.7,2.45,3,86,Job Portal,Yes,2208756
+G15_E00392,20,Male,Single,Diploma,Production,Colombo,Permanent,1,130918,17.1,5,87,9,1.6,1.5,0,85,Agency,No,1701934
+G15_E00857,37,Female,Single,Professional Qualification,Production,Matara,Intern,3,188189,21.4,3,85,25,3.63,4.5,4,24,Agency,No,2258268
+G15_E00248,37,Male,Single,Diploma,Customer Service,Galle,Contract,4,154288,14.9,5,100,31,2.68,4.42,3,93,Walk-in,No,1851456
+G15_E00349,33,Male,Single,Professional Qualification,HR,Colombo,Part-time,5,144297,0.5,1,77,14,3.23,4.08,1,88,Job Portal,Yes,1731564
+G15_E00905,23,Female,Single,Professional Qualification,Finance,Jaffna,Contract,2,245461,7.1,2,109,38,3.24,2.21,0,44,Referral,No,2945532
+G15_E00467,26,Male,Married,Diploma,Customer Service,Matara,Contract,4,145507,3.4,2,79,6,3.73,3.31,4,68,LinkedIn,Yes,1746084
+G15_E00038,47,Male,Married,Professional Qualification,Marketing,Negombo,Contract,3,185077,22.2,2,21,25,1.92,2.61,3,80,Campus Hiring,No,2220924
+G15_E00839,30,Male,Married,Diploma,Marketing,Jaffna,Intern,2,219953,7,3,36,13,4.61,3.22,3,48,Campus Hiring,No,2639436
+G15_E00006,50,Female,Single,Bachelor,Logistics,Colombo,Intern,2,106942,9.2,5,92,17,3.61,2.96,0,60,Walk-in,Yes,1283304
+G15_E00226,28,Female,Married,Master,Production,Matara,Intern,2,90827,13.2,2,67,30,3.17,4.38,1,59,Walk-in,No,1089924
+G15_E00796,53,Female,Married,Bachelor,Sales,Matara,Permanent,5,234348,1.6,3,32,30,2.89,1.7,0,0,Walk-in,No,2812176
+G15_E00196,53,Female,Married,Master,Operations,Kandy,Permanent,3,227322,2.4,5,32,20,4.91,2.8,3,7,Referral,No,2727864
+G15_E00636,,Male,Married,A/L,Finance,Kurunegala,Part-time,4,191763,12.9,3,89,23,1.36,4.09,2,6,Walk-in,Yes,2301156
+G15_E00322,50,Female,Married,Master,Customer Service,Matara,Permanent,2,225099,18.4,1,6,22,3.08,1.53,2,27,Job Portal,No,2701188
+G15_E00610,23,Female,Married,Diploma,Sales,Kandy,Intern,4,81392,22.1,2,91,19,1.11,4.31,3,64,Job Portal,No,976704
+G15_E00059,42,Female,Single,Master,Production,Kandy,Permanent,3,124814,18.2,3,113,2,1.52,3.55,1,24,Campus Hiring,Yes,1497768
+G15_E00700,59,Male,Married,A/L,IT,Kandy,Permanent,5,227695,0.5,1,106,31,1.13,2.35,3,15,Campus Hiring,No,2732340
+G15_E00475,49,Male,Single,Professional Qualification,Sales,Galle,Part-time,3,188973,15.2,4,67,20,3.18,1.92,2,99,LinkedIn,Yes,2267676
+G15_E00363,52,Male,Married,Master,Logistics,Jaffna,Contract,1,40244,19.1,2,71,22,4.92,3.5,4,10,Walk-in,No,482928
+G15_E00358,38,Male,Single,Master,Logistics,Kurunegala,Permanent,2,94960,8.1,4,91,39,1.46,1.18,1,96,LinkedIn,Yes,1139520
+G15_E00506,31,Female,Single,Bachelor,Production,Jaffna,Part-time,1,111218,5,2,119,7,4.81,3.06,3,31,Job Portal,yes,1334616
+G15_E00167,43,Female,Single,Professional Qualification,Finance,Matara,Permanent,2,139193,0.2,5,79,2,4.68,4.2,3,61,Campus Hiring,No,1670316
+G15_E00084,22,Female,Married,Bachelor,,Galle,Contract,1,214053,0.4,4,82,35,1.97,2.44,1,20,Referral,No,2568636
+G15_E00979,39,Female,Single,Bachelor,IT,Jaffna,Intern,1,34773,1.2,1,27,6,2.02,4.48,2,28,Campus Hiring,No,417276
+G15_E00423,49,Female,Single,A/L,Marketing,Jaffna,Intern,2,177650,18.6,4,51,24,1.31,2.77,4,64,Job Portal,Yes,2131800
+G15_E00989,29,Female,Single,Diploma,Customer Service,Jaffna,Part-time,5,169424,19.2,2,57,31,2.8,4.52,4,28,LinkedIn,No,2033088
+G15_E00266,27,Female,Married,Diploma,Sales,Kurunegala,Permanent,1,86322,13.7,2,73,8,2.57,2.69,2,51,Walk-in,No,1035864
+G15_E00826,38,Male,Single,A/L,Logistics,Kandy,Permanent,5,55134,14.9,2,29,15,2.23,2.74,0,85,Agency,No,661608
+G15_E00759,25,Female,Single,Bachelor,Operations,Kurunegala,Part-time,1,214133,23,3,73,11,4.97,4.72,2,86,Referral,Yes,2569596
+G15_E00236,42,Female,Single,Master,Operations,Matara,Intern,1,209658,3.7,1,97,24,1.25,2.4,2,7,Campus Hiring,No,2515896
+G15_E00521,23,Female,Single,Bachelor,IT,Kandy,Intern,1,46887,18.9,5,2,14,4.11,1.1,3,9,Referral,Yes,562644
+G15_E00630,40,Female,Married,Bachelor,HR,Jaffna,Part-time,4,248415,22.7,4,1,14,3.05,3.04,3,15,Walk-in,No,2980980
+G15_E00596,52,Male,Married,A/L,HR,Matara,Permanent,1,176806,15.1,5,10,24,3.96,2,1,29,Agency,No,2121672
+G15_E00835,22,male ,Married,Master,Sales,Jaffna,Permanent,2,149929,22.3,4,78,23,2.99,4.74,4,90,Walk-in,No,1799148
+G15_E00022,24,Female,Married,A/L,Operations,Galle,Contract,2,160669,18.6,4,87,17,3.47,2.86,1,23,Campus Hiring,Yes,1928028
+G15_E00412,24,Female,Married,Bachelor,IT,Kurunegala,Permanent,5,161011,9.1,3,54,7,4.89,4.65,4,58,Campus Hiring,No,1932132
+G15_E00387,39,Female,Married,Master,Operations,Colombo,Part-time,5,30414,22.8,3,18,36,1.58,3.81,3,16,Job Portal,No,364968
+G15_E00789,38,Female,Married,Diploma,Production,Jaffna,Part-time,4,188013,3.4,5,45,13,2.5,4.22,3,72,Referral,No,2256156
+G15_E00319,25,Female,Single,Professional Qualification,Production,Kandy,Contract,5,125964,19.5,5,38,2,3.61,3.49,2,21,Job Portal,Yes,1511568
+G15_E00790,44,Female,Married,Bachelor,Production,Kandy,Contract,2,72982,24.5,2,53,28,4.66,4.04,3,8,Walk-in,Yes,875784
+G15_E00098,24,Female,Married,A/L,Production,Matara,Permanent,4,50668,1.2,-1,34,37,1.04,2.76,4,30,Job Portal,No,608016
+G15_E00231,51,Female,Married,Diploma,Customer Service,Jaffna,Part-time,3,51853,24.3,3,103,25,2.12,4.08,2,51,Agency,No,622236
+G15_E00378,53,Female,Single,A/L,Operations,Jaffna,Permanent,3,181646,19,5,105,36,2.87,4.67,2,93,Referral,No,2179752
+G15_E00990,39,Female,Single,Diploma,Logistics,Galle,Contract,3,170182,6.3,5,43,25,3.06,1.88,2,19,Referral,Yes,2042184
+G15_E00780,48,Male,Married,Master,Operations,Colombo,Contract,4,92832,0.2,3,96,19,2.6,3.89,3,16,Agency,No,1113984
+G15_E00619,34,Female,Single,Professional Qualification,IT,Colombo,Intern,3,72601,9.8,2,98,14,1.71,3.39,2,70,Walk-in,No,871212
+G15_E00273,39,Female,Married,A/L,Sales,Matara,Intern,2,,0.2,4,13,17,4.85,2.11,0,79,Campus Hiring,No,
+G15_E00891,32,Male,Single,Master,Customer Service,Negombo,Part-time,3,130725,6.2,3,80,27,3.08,1.18,4,72,Job Portal,No,1568700
+G15_E00809,28,Female,Single,Professional Qualification,Customer Service,Kurunegala,Contract,3,99121,24.7,5,21,21,3.74,1.06,4,64,Referral,No,1189452
+G15_E00268,25,Female,Single,Bachelor,Operations,Jaffna,Part-time,1,215469,8,2,56,28,1.27,1.88,1,14,Agency,No,2585628
+G15_E00714,,Female,Married,Bachelor,Logistics,Galle,Intern,3,237949,5.4,3,45,3,2.13,1.36,1,27,Agency,No,2855388
+G15_E00061,55,Female,Single,Professional Qualification,Operations,Negombo,Permanent,1,118173,15.6,2,8,39,3.65,3.4,3,36,Campus Hiring,No,1418076
+G15_E00183,56,Male,Married,Master,Production,Jaffna,Permanent,3,186202,11.4,2,68,15,1.39,3.59,0,47,LinkedIn,No,2234424
+G15_E00710,23,Female,Married,Professional Qualification,Finance,Kandy,Part-time,5,230469,3.9,1,96,12,2.93,1.58,0,89,Job Portal,No,2765628
+G15_E00401,29,Female,Single,Master,HR,Kandy,Contract,4,74084,15.9,2,108,3,,2.73,4,1,Job Portal,No,889008
+G15_E00083,42,Male,Single,Diploma,Logistics,Negombo,permanent ,3,88641,14.5,3,28,35,1.71,2.44,0,58,Job Portal,No,1063692
+G15_E00931,60,Female,Married,A/L,Customer Service,Negombo,Contract,2,98676,8.5,3,42,32,2.21,1.76,4,88,Referral,No,1184112
+G15_E00002,38,Male,Single,Diploma,Customer Service,Kurunegala,Contract,3,182096,2.2,2,1,11,4.43,2.26,4,42,LinkedIn,Yes,2185152
+G15_E00820,22,Female,Single,Master,Logistics,Matara,Intern,5,185509,4.6,2,79,11,2.77,1.45,2,51,Agency,No,2226108
+G15_E00616,52,Male,Single,A/L,Logistics,Jaffna,Intern,1,168577,7.7,1,71,35,2.67,2.01,2,37,Referral,Yes,2022924
+G15_E00865,32,Female,Single,Master,Sales,Kandy,Permanent,1,30737,11.1,2,57,13,1.62,2.39,4,95,Walk-in,No,368844
+G15_E00827,58,Female,Single,A/L,Customer Service,Jaffna,Intern,3,141828,19.4,5,93,3,1.38,2.01,1,31,Referral,No,1701936
+G15_E00173,38,Male,Married,Master,IT,Matara,Contract,3,244375,6.1,4,14,34,4.11,1.68,1,65,Campus Hiring,Yes,2932500
+G15_E00108,54,Female,Married,Professional Qualification,Production,Colombo,Part-time,3,75782,24.9,5,82,15,2.45,3.77,0,9,Job Portal,No,909384
+G15_E00446,60,Female,Married,Diploma,Production,Galle,Contract,1,199672,14.2,3,56,2,3.54,1.88,2,55,Agency,Yes,2396064
+G15_E00131,32,male ,Married,Master,Production,Galle,Intern,1,139148,19.3,2,41,36,3.44,1.65,1,16,Agency,No,1669776
+G15_E00388,56,Male,Married,Bachelor,Sales,Kandy,Permanent,2,121724,21.3,5,116,14,2.67,2.91,1,42,Campus Hiring,No,1460688
+G15_E00688,55,Female,Single,Master,HR,Negombo,Part-time,3,56936,15.7,5,54,0,1.71,3.24,1,83,Referral,No,683232
+G15_E00391,39,Male,Married,Bachelor,Logistics,Negombo,Permanent,2,204117,17.8,,16,36,4.2,4.44,4,41,LinkedIn,Yes,2449404
+G15_E00959,25,Male,Married,Professional Qualification,Operations,Kurunegala,Part-time,5,249829,19.2,5,21,26,4.85,4.86,1,1,Job Portal,No,2997948
+G15_E00663,21,Male,Single,Bachelor,Finance,Negombo,Part-time,5,167762,24.7,2,116,33,2.59,4.91,3,40,LinkedIn,No,2013144
+G15_E00719,28,Male,Single,Master,,Kandy,Part-time,3,194180,15.3,4,91,5,4.11,2.96,0,33,Walk-in,Yes,2330160
+G15_E01000,54,Female,Married,Diploma,Production,Jaffna,Part-time,4,216641,6.8,5,13,20,4.6,3.22,1,90,LinkedIn,Yes,2599692
+G15_E00615,26,Male,Married,Master,Production,Negombo,Permanent,2,215224,24.5,3,109,19,4.74,1.64,0,48,Walk-in,No,2582688
+G15_E00325,32,Male,Single,Master,Production,Colombo,Intern,1,178964,22.1,1,11,16,3.41,4.96,0,69,Referral,Yes,2147568
+G15_E00896,44,Female,Single,Professional Qualification,IT,Matara,Intern,2,40041,14,1,8,11,1.84,3.25,3,21,Job Portal,No,480492
+G15_E00238,22,Female,Single,Bachelor,Customer Service,Colombo,Permanent,1,72131,23.7,5,19,34,4.77,2.35,3,75,Campus Hiring,Yes,865572
+G15_E00189,46,Female,Married,A/L,Sales,Galle,Contract,5,,1.4,5,107,13,4.87,1.64,1,48,Agency,No,
+G15_E00055,29,Female,Single,Diploma,Operations,Colombo,Contract,5,192604,10.6,3,6,6,3.87,1.36,2,79,Agency,No,2311248
+G15_E00121,46,Male,Married,A/L,HR,Jaffna,Intern,3,181048,13,3,63,7,2.78,1.01,4,26,Job Portal,No,2172576
+G15_E00842,45,Male,Single,Bachelor,Finance,Matara,Part-time,5,188134,2.9,3,59,4,1.28,1.2,4,39,Walk-in,No,2257608
+G15_E00573,60,Female,Single,Diploma,HR,Jaffna,Intern,2,202035,23.2,4,95,34,3.24,1.53,4,20,Walk-in,No,2424420
+G15_E00023,53,Female,Married,Diploma,Production,Kurunegala,Contract,5,69582,10.1,1,46,4,4.3,4.73,4,5,Referral,No,834984
+G15_E00317,53,Male,Married,A/L,HR,Negombo,Contract,5,204628,21.1,5,118,16,2.99,1.78,3,82,Campus Hiring,No,2455536
+G15_E00981,53,Female,Single,Bachelor,Finance,Galle,Part-time,2,56900,16.1,5,95,29,2.09,3.32,3,71,Campus Hiring,Yes,682800
+G15_E00784,50,Male,Single,Bachelor,Production,Jaffna,Part-time,5,236224,12.6,1,26,4,3.36,1.15,3,18,Walk-in,Yes,2834688
+G15_E00071,49,Male,Single,Master,Logistics,Matara,Part-time,3,138734,8.8,3,118,17,1.52,2.08,1,76,Agency,No,1664808
+G15_E00801,44,Female,Single,A/L,Production,Matara,Part-time,3,65628,23.2,5,64,29,2.46,3.82,0,29,Referral,No,787536
+G15_E00882,37,Male,Single,A/L,Finance,Colombo,Intern,2,163020,1.4,1,48,30,2.29,4.97,3,68,Referral,No,1956240
+G15_E00626,20,Female,Married,Professional Qualification,Marketing,Kurunegala,Contract,2,36515,4.1,1,96,4,2.28,2.38,3,15,Campus Hiring,No,438180
+G15_E00887,39,Female,Single,Bachelor,Marketing,Jaffna,Intern,1,33354,19.7,2,11,39,2.16,2.65,4,22,LinkedIn,No,400248
+G15_E00484,31,Male,Single,Professional Qualification,Finance,Matara,Contract,1,90346,0.8,2,41,17,1.66,4.37,4,5,Agency,Yes,1084152
+G15_E00814,22,Female,Single,Bachelor,Marketing,Kandy,Contract,3,232114,12.7,5,12,36,2.73,3.86,0,57,Walk-in,No,2785368
+G15_E00480,,Female,Married,Diploma,Customer Service,Colombo,Permanent,2,189817,10,4,113,8,1.1,3.24,0,55,Campus Hiring,No,2277804
+G15_E00836,57,Female,Single,Master,IT,Kandy,Contract,1,239706,6.8,4,81,9,2.09,2.65,0,53,Job Portal,Yes,2876472
+G15_E00153,23,Male,Married,Master,IT,Matara,Intern,2,91871,10.2,1,96,16,3.26,3.41,0,57,Job Portal,Yes,1102452
+G15_E00792,38,Male,Single,Bachelor,Sales,Kurunegala,Contract,5,80532,16.7,3,58,22,2.2,2.74,4,90,Referral,No,966384
+G15_E00973,26,Male,Married,Bachelor,Sales,Jaffna,Contract,1,118116,13.1,4,116,15,2.53,4.42,2,21,Agency,No,1417392
+G15_E00092,51,Female,Single,A/L,IT,Kandy,Part-time,2,214350,14.5,5,62,26,2.29,1.87,2,80,Job Portal,Yes,2572200
+G15_E00904,41,Male,Married,Diploma,Logistics,Colombo,Contract,1,74144,11.6,3,96,32,3.27,3.74,4,3,Walk-in,No,889728
+G15_E00456,22,Male,Married,Professional Qualification,Production,Colombo,Permanent,4,41619,15.8,1,68,32,1.61,4.98,1,23,Agency,No,499428
+G15_E00051,21,Male,Single,Master,Production,Galle,Contract,5,218475,22.3,1,0,26,3.86,2.36,0,80,Campus Hiring,No,2621700
+G15_E00911,54,Male,Married,Diploma,Production,Galle,Part-time,5,132007,8.2,3,115,1,2.71,2.03,4,43,Campus Hiring,Yes,1584084
+G15_E00550,47,Female,Single,Bachelor,Marketing,Colombo,Intern,1,236640,23.7,3,23,0,2.64,2.88,1,96,Referral,No,2839680
+G15_E00421,57,Male,Married,Bachelor,IT,Matara,Intern,4,118404,4.2,4,57,36,1.34,1.14,2,2,Campus Hiring,No,1420848
+G15_E00565,43,Male,Married,Professional Qualification,Customer Service,Kurunegala,Permanent,4,136722,0.8,3,103,20,4.73,2.9,4,52,Campus Hiring,No,1640664
+G15_E00751,56,Female,Married,Master,HR,Kandy,Part-time,5,85569,22.7,2,30,36,3.96,3.18,1,73,Agency,Yes,1026828
+G15_E00225,26,Female,Married,Diploma,Production,Colombo,Part-time,1,42772,1.6,3,36,6,,1.35,4,22,Agency,No,513264
+G15_E00207,22,Male,Single,Professional Qualification,Production,Galle,Permanent,3,131842,9.3,3,48,10,4.2,1.25,3,5,Job Portal,Yes,1582104
+G15_E00859,45,Male,Married,Master,HR,Kurunegala,Contract,3,155874,24.7,1,90,9,2.3,3.73,4,59,Campus Hiring,No,1870488
+G15_E00762,51,Female,Married,A/L,Operations,Jaffna,Contract,2,219580,17.4,4,114,12,3.04,1.27,3,27,Referral,No,2634960
+G15_E00631,28,Female,Married,Bachelor,Production,Negombo,Part-time,1,113108,12.7,4,116,20,2.15,4.09,4,52,Campus Hiring,No,1357296
+G15_E00771,41,Female,Married,A/L,IT,Kandy,Permanent,1,150565,22.8,1,73,7,1.28,4.1,4,71,LinkedIn,No,1806780
+G15_E00029,31,Female,Married,Bachelor,Production,Galle,Part-time,5,232392,11.1,2,10,27,3.67,4.14,0,17,Referral,No,2788704
+G15_E00118,60,Male,Married,A/L,HR,Colombo,Intern,2,182952,2.8,3,67,23,4.2,4.38,3,15,Agency,Yes,2195424
+G15_E00186,43,Female,Single,Diploma,Production,Galle,Permanent,2,130771,0.3,3,34,35,1.62,1.42,3,26,Campus Hiring,Yes,1569252
+G15_E00640,28,Female,Single,A/L,IT,Kandy,Intern,4,235724,7.4,3,22,24,1.48,3.97,2,53,Agency,No,2828688
+G15_E00240,52,Female,Single,Master,Marketing,Kurunegala,Part-time,1,204414,17.4,1,1,25,3.06,3.01,4,88,Job Portal,No,2452968
+G15_E00999,26,Female,Single,Professional Qualification,HR,Colombo,Permanent,1,59587,17.7,3,73,21,3.89,1.2,3,60,Agency,Yes,715044
+G15_E00135,30,Male,Married,A/L,IT,Jaffna,Permanent,5,219549,23,2,10,26,1.11,3.98,3,66,Referral,No,2634588
+G15_E00539,39,Male,Married,Diploma,Marketing,Negombo,Contract,2,106431,3,4,49,31,3.2,3.86,1,37,LinkedIn,Yes,1064310
+G15_E00520,24,Male,Single,Diploma,Operations,Kurunegala,Contract,1,151724,23.1,3,45,23,1.14,4.77,1,56,Job Portal,No,1820688
+G15_E00429,29,Male,Married,A/L,Finance,Jaffna,Contract,1,173037,23.4,4,94,17,2.05,3.01,2,55,LinkedIn,No,2076444
+G15_E00673,48,Male,Single,Diploma,Customer Service,Jaffna,Permanent,4,143924,17.6,5,1,38,3.76,2.88,4,56,Agency,No,1727088
+G15_E00447,41,Female,Single,A/L,Logistics,Kurunegala,Intern,1,237754,7.5,1,73,17,2.88,1.16,4,20,Campus Hiring,No,2853048
+G15_E00511,43,Male,Married,A/L,IT,Colombo,Permanent,5,131703,19.8,4,110,29,2.87,3.64,4,2,Walk-in,No,1580436
+G15_E00785,36,Male,Married,Master,IT,Negombo,Intern,5,117236,0.3,5,0,10,3.65,2.98,2,26,Walk-in,No,1406832
+G15_E00313,39,Female,Married,Professional Qualification,Finance,Negombo,Intern,3,53617,20.7,5,46,4,4.5,3.92,1,3,Referral,No,643404
+G15_E00867,37,Female,Single,A/L,Logistics,Jaffna,Part-time,5,228126,11.6,3,42,0,3.09,1.88,4,5,Job Portal,Yes,2737512
+G15_E00928,54,Female,Single,Master,Production,Colombo,Contract,4,136206,5.1,4,41,33,2.83,3.81,4,29,Walk-in,No,1634472
+G15_E00629,24,Female,Single,Professional Qualification,IT,Kurunegala,Permanent,3,238504,17.7,1,56,17,1.59,2.17,0,42,Campus Hiring,Yes,2862048
+G15_E00960,29,Female,Married,Diploma,Logistics,Galle,Part-time,3,127034,12.8,,89,15,4.11,4.2,4,24,Job Portal,No,1524408
+G15_E00528,27,Male,Married,Master,Marketing,Jaffna,Contract,1,123734,6,3,46,37,4.78,1.39,0,65,Campus Hiring,Yes,1484808
+G15_E00577,44,Female,Single,Bachelor,Production,Colombo,Contract,5,140802,15,,29,1,2.45,3.28,4,35,Referral,No,1689624
+G15_E00159,38,Male,Single,Bachelor,Marketing,Kandy,Contract,1,195332,13.6,2,107,22,3.21,2.65,4,8,Walk-in,No,2343984
+G15_E00543,31,Male,Married,Diploma,Logistics,Colombo,Contract,5,130757,7.8,1,44,17,4.26,1.82,2,98,LinkedIn,Yes,1569084
+G15_E00227,56,Female,Married,A/L,Operations,Jaffna,Permanent,5,218590,21.3,4,16,9,1.96,2.34,3,75,Walk-in,No,2623080
+G15_E00712,23,Female,Married,Bachelor,Operations,Kurunegala,Intern,1,122675,22.7,3,56,10,1.65,3.53,1,89,Campus Hiring,No,1472100
+G15_E00872,57,Male,Married,A/L,Operations,Galle,Part-time,3,182680,5.7,4,18,13,1.09,2.3,1,97,Job Portal,Yes,2192160
+G15_E00732,32,Male,Married,A/L,Logistics,Kurunegala,Part-time,3,51805,19.8,1,26,5,2.01,4.78,2,5,LinkedIn,No,621660
+G15_E00880,41,Female,Married,Master,Logistics,Colombo,Intern,5,45515,7.7,4,41,35,4.72,3,3,7,Walk-in,No,546180
+G15_E00591,51,Male,Married,Master,IT,Jaffna,Permanent,5,236575,19.5,5,77,27,3.91,3.58,0,29,Campus Hiring,No,2838900
+G15_E00034,42,Female,Married,Professional Qualification,Sales,Negombo,Intern,2,242960,2.9,2,1,32,2.83,2.77,3,35,Agency,Yes,2915520
+G15_E00665,51,Male,Single,Professional Qualification,Operations,Negombo,Part-time,4,59104,18.8,3,109,25,3.29,5,2,29,Walk-in,No,709248
+G15_E00815,60,Male,Married,Diploma,Sales,Kandy,Intern,4,143203,8.1,5,67,9,2.05,1.87,1,65,Referral,Yes,1718436
+G15_E00335,55,Female,Married,Professional Qualification,Sales,Negombo,Contract,2,67477,11.7,5,68,26,2.72,1.59,1,2,LinkedIn,Yes,809724
+G15_E00431,26,Male,Single,Master,Sales,Jaffna,Permanent,5,204029,24.2,5,47,14,3.23,1.68,1,16,Walk-in,No,2448348
+G15_E00945,54,Female,Single,Master,Logistics,Colombo,Part-time,2,,14.8,4,8,26,2.35,2.14,0,68,Campus Hiring,Yes,
+G15_E00624,55,Female,Married,Diploma,Sales,Kurunegala,Part-time,4,171042,17.9,5,25,3,2.29,3.08,2,60,Agency,No,2052504
+G15_E00704,39,Female,Married,Master,Finance,Colombo,Permanent,5,191015,21,4,30,39,1.22,4.14,2,85,Referral,No,2292180
+G15_E00737,28,Female,Single,Diploma,Logistics,Negombo,Permanent,5,39313,14.7,3,83,30,2.71,3.18,1,9,Job Portal,No,471756
+G15_E00451,85,Male,Married,Professional Qualification,Sales,Colombo,Permanent,3,121319,8.7,4,38,34,2.47,1.27,2,34,Campus Hiring,No,1455828
+G15_E00510,28,Female,Married,Master,Production,Kandy,Part-time,5,211995,6,1,119,5,1.53,4.06,0,71,LinkedIn,No,2543940
+G15_E00028,52,Female,Single,Bachelor,Operations,Kandy,Permanent,2,64886,23.9,3,9,12,1.66,2.35,2,17,Agency,No,778632
+G15_E00766,51,Female,Single,Bachelor,Production,Kandy,Permanent,3,190301,17,4,106,35,2.64,3.3,2,97,Walk-in,No,2283612
+G15_E00306,38,Male,Single,Diploma,Production,Matara,Part-time,5,184557,9.4,,40,1,1.86,3.53,0,59,LinkedIn,No,2214684
+G15_E00831,29,Male,Single,A/L,Customer Service,Negombo,Permanent,1,82324,23.9,1,37,6,1.81,2.1,1,62,LinkedIn,No,987888
+G15_E00237,58,Female,Single,A/L,Finance,Galle,Part-time,3,36179,16.9,2,74,2,4.98,1.94,2,65,Campus Hiring,No,434148
+G15_E00989,29,Female,Single,Diploma,Customer Service,Jaffna,Part-time,5,169424,19.2,2,57,31,2.8,4.52,4,28,LinkedIn,No,2033088
+G15_E00515,59,Female,Single,A/L,Operations,Matara,Part-time,1,209983,20.6,1,12,15,4.56,4.41,1,27,Job Portal,No,2519796
+G15_E00870,20,male ,Single,Diploma,Customer Service,Negombo,Permanent,3,104801,19.1,5,93,14,3.27,2.57,1,66,Agency,Yes,1257612
+G15_E00499,29,Male,Single,Diploma,HR,Kandy,Contract,2,30708,14.4,5,103,34,3.37,3.02,3,88,Campus Hiring,No,368496
+G15_E00707,23,Male,Married,Professional Qualification,Sales,Colombo,Intern,2,41336,6.4,1,112,29,4.72,3.15,4,58,Referral,No,496032
+G15_E00903,60,Male,Single,Master,Operations,Kandy,Contract,4,204297,5.1,1,21,21,2.72,4.67,0,0,Referral,No,2451564
+G15_E00892,42,Male,Married,Diploma,Logistics,Matara,Contract,1,109043,14.5,5,91,29,4.37,1.11,0,45,Campus Hiring,No,1308516
+G15_E00411,25,Female,Married,Bachelor,Production,Kurunegala,Contract,3,46388,3.9,5,10,9,3.79,3.11,3,84,Referral,No,556656
+G15_E00571,48,Male,Married,Diploma,Operations,Colombo,Intern,2,133961,2,5,36,35,3.1,2.11,3,38,Agency,No,1607532
+G15_E00080,43,Male,Single,Professional Qualification,Logistics,Kurunegala,Part-time,3,67696,5.2,,75,20,3.15,2.66,3,16,Referral,No,812352
+G15_E00643,21,Female,Married,Diploma,Finance,Kurunegala,Intern,2,84587,0.9,4,44,33,1.99,1.39,1,60,Agency,No,1015044
+G15_E00478,20,Female,Married,Diploma,Customer Service,Colombo,Contract,4,56091,18.1,4,119,22,2.82,4.32,3,26,Campus Hiring,Yes,673092
+G15_E00076,28,Male,Single,A/L,Sales,Negombo,Permanent,1,54744,2.4,5,0,9,3.56,3.49,1,6,Job Portal,No,656928
+G15_E00523,102,Male,Married,Professional Qualification,Marketing,Matara,Permanent,2,125695,21.5,3,114,8,2.77,2.79,4,27,LinkedIn,No,1508340
+G15_E00262,27,Male,Married,A/L,Sales,Kurunegala,Permanent,2,147689,16.8,1,50,0,2.08,4.9,2,11,Referral,Yes,1772268
+G15_E00690,31,Male,Married,A/L,Logistics,Matara,Permanent,5,93909,21.3,4,22,11,1.08,3.69,2,4,Referral,No,1126908
+G15_E00435,,Female,Single,Diploma,Logistics,Colombo,Permanent,1,151065,15.3,2,100,23,1.52,4.46,1,6,Campus Hiring,Yes,1812780
+G15_E00800,44,Male,Married,Bachelor,Customer Service,Matara,Permanent,4,30847,1.6,1,27,30,4.6,1.18,2,54,Referral,No,370164
+G15_E00722,26,Male,Single,Professional Qualification,,Kandy,Permanent,1,57975,21.2,4,27,34,1.71,4.29,4,4,Campus Hiring,No,695700
+G15_E00192,27,Male,Married,Master,Production,Galle,Contract,3,134317,1.5,4,77,38,1.7,3.63,4,38,Job Portal,No,1611804
+G15_E00323,33,Male,Single,Professional Qualification,Operations,Negombo,Intern,4,215497,2,2,116,22,2.24,4.18,1,36,Referral,No,2585964
+G15_E00676,50,Female,Married,Master,Logistics,Colombo,Part-time,3,112068,20.1,3,65,13,3.73,1.84,3,79,Campus Hiring,No,1344816
+G15_E00072,57,Male,Single,Master,HR,Colombo,Part-time,4,248064,17,2,63,15,3.71,1.77,2,84,Job Portal,No,2976768
+G15_E00205,22,Male,Married,Master,HR,Matara,Permanent,3,40451,8.2,4,51,7,1.58,2.46,0,71,Walk-in,No,485412
+G15_E00513,47,Male,Married,Master,Finance,Kandy,Permanent,4,169392,17.5,4,43,0,3.6,2.36,4,44,Campus Hiring,No,2032704
+G15_E00150,24,Female,Married,Professional Qualification,Logistics,Negombo,Intern,2,199384,15.6,3,118,4,3.7,2.43,0,58,Agency,No,2392608
+G15_E00929,25,Male,Married,Master,Production,Negombo,Part-time,3,148229,2.6,,64,0,1.09,3.41,3,17,Referral,No,1778748
+G15_E00127,32,Male,Single,Professional Qualification,Marketing,Matara,Part-time,1,126750,8.7,4,115,4,3.97,1.19,3,38,LinkedIn,No,1521000
+G15_E00360,53,Male,Married,A/L,IT,Negombo,Permanent,5,246093,19.1,5,87,31,3.85,4.53,2,10,Walk-in,No,2953116
+G15_E00492,46,Female,Single,Bachelor,Finance,Galle,Contract,3,225237,2.6,1,1,27,3.86,4.09,4,97,Walk-in,No,2702844
+G15_E00776,36,Female,Single,Diploma,IT,Galle,Intern,3,174574,11.2,4,33,25,2.32,2,0,51,Job Portal,Yes,2094888
+G15_E00985,29,Female,Married,Master,Finance,Colombo,Intern,2,32221,20.2,1,23,16,3.65,3.82,0,92,LinkedIn,No,386652
+G15_E00917,52,Female,Married,Master,Logistics,Galle,Permanent,2,73586,22.7,1,43,3,3.42,3.78,1,10,Job Portal,No,883032
+G15_E00772,53,Female,Single,A/L,Logistics,Galle,Permanent,1,108591,1.7,4,11,38,4.02,4.24,0,14,LinkedIn,No,1303092
+G15_E00425,31,Male,Married,Diploma,Finance,Matara,Intern,5,119213,19,5,46,31,4.92,1.36,3,90,Job Portal,No,1430556
+G15_E00309,23,Female,Married,Diploma,Customer Service,Kurunegala,Permanent,4,101931,7,2,76,0,4.57,4.51,1,66,LinkedIn,No,1223172
+G15_E00342,49,Male,Married,A/L,Marketing,Jaffna,Part-time,1,,14,1,87,12,3.54,1.45,3,4,Job Portal,No,
+G15_E00829,37,Female,Married,Bachelor,Finance,Negombo,Intern,1,200799,16.8,4,6,17,2.14,1.52,3,24,Referral,Yes,2409588
+G15_E00040,60,Male,Married,Diploma,Finance,Galle,Permanent,5,223645,10,10,117,33,3.02,1.99,0,56,Campus Hiring,No,2683740
+G15_E00545,42,Female,Single,A/L,Marketing,Jaffna,Contract,5,67758,17.6,3,0,14,2.73,2.01,4,88,Agency,No,813096
+G15_E00680,24,Female,Single,Professional Qualification,Operations,Matara,Permanent,4,,25,4,117,12,2.18,2.22,2,74,Campus Hiring,Yes,
+G15_E00289,56,Female,Married,Bachelor,HR,Jaffna,Intern,2,131737,3.1,2,101,35,4.14,3.3,4,65,Job Portal,No,1580844
+G15_E00448,33,Male,Single,A/L,Operations,Kandy,Part-time,2,113640,6.1,1,14,33,2.6,2.02,4,41,Job Portal,No,1363680
+G15_E00298,38,Female,Married,Master,Marketing,Jaffna,Intern,3,54743,16.3,3,55,28,1.71,1.29,2,53,LinkedIn,No,656916
+G15_E00438,36,Female,Single,Master,Operations,Jaffna,Intern,3,85526,22.9,4,20,4,3.63,4.94,1,80,LinkedIn,No,1026312
+G15_E00119,25,Female,Single,Professional Qualification,Marketing,Negombo,Permanent,4,106602,13,2,3,39,1.61,3.55,3,45,LinkedIn,Yes,1279224
+G15_E00065,57,Male,Single,A/L,Operations,Jaffna,Intern,2,71226,1.4,5,105,10,4.22,4.28,2,51,Job Portal,Yes,854712
+G15_E00893,58,Male,Single,Diploma,IT,Jaffna,Contract,1,245886,21.3,3,64,17,4.63,4.13,3,42,Campus Hiring,Yes,3196518
+G15_E00822,39,Male,Married,Diploma,IT,Negombo,Contract,2,85598,1.7,4,109,5,4.46,2.82,0,7,Referral,Yes,1027176
+G15_E00819,40,Female,Single,Bachelor,Finance,Jaffna,Permanent,3,105625,15.9,,64,33,3.05,3.82,3,41,LinkedIn,Yes,1267500
+G15_E00321,43,Male,Married,Bachelor,IT,Kandy,Intern,4,,11.9,4,111,14,2.63,3.77,3,24,Agency,Yes,
+G15_E00016,23,Female,Single,Professional Qualification,Marketing,Galle,Permanent,1,179516,24.6,3,27,18,4.85,2.68,4,73,Job Portal,No,2154192
+G15_E00116,37,Male,Married,Diploma,Logistics,Kandy,Intern,5,148038,10.9,4,72,26,4.6,2.42,1,99,LinkedIn,Yes,1776456
+G15_E00525,20,Female,Single,Professional Qualification,Marketing,Galle,Intern,4,162911,4,2,77,30,3.84,2.48,2,30,Agency,No,1954932
+G15_E00476,40,Female,Married,Master,Sales,Colombo,Contract,3,115761,8.4,2,82,28,3.03,3.2,2,57,Referral,No,1389132
+G15_E00079,50,Male,Single,A/L,Operations,Colombo,Intern,4,70395,23.2,4,55,34,3.81,2.4,1,89,Agency,No,844740
+G15_E00220,34,Female,Single,Professional Qualification,Customer Service,Negombo,Part-time,1,,5.9,,27,39,1.32,2.88,2,69,LinkedIn,Yes,
+G15_E00368,42,Female,Married,Professional Qualification,Sales,Jaffna,Part-time,4,162392,7.5,1,94,5,3.45,3.03,3,29,Campus Hiring,Yes,1948704
+G15_E00818,59,Male,Married,Master,Sales,Kandy,Contract,1,247034,10.9,1,62,39,2.3,4.49,1,98,Campus Hiring,No,2964408
+G15_E00915,48,Male,Single,Professional Qualification,Sales,Galle,Part-time,5,166144,2.3,3,96,18,1.1,4.83,4,31,Walk-in,No,1993728
+G15_E00318,49,Male,Married,Master,Customer Service,Matara,Permanent,2,92886,17.7,1,31,18,2.68,4.95,2,70,LinkedIn,No,1114632
+G15_E00312,53,Male,Married,Master,Finance,Kurunegala,Intern,3,244289,12.7,1,107,20,3.86,3.18,0,32,Job Portal,No,2931468
+G15_E00503,37,Female,Married,Bachelor,Production,Jaffna,Contract,1,198625,8.8,4,76,24,,2.9,3,13,Referral,Yes,2383500
+G15_E00941,20,Female,Married,Master,Logistics,Kandy,Intern,5,47168,14.5,5,46,29,2.64,1.85,3,50,Agency,No,566016
+G15_E00844,50,Female,Single,Diploma,IT,Matara,Permanent,4,92039,2,4,70,7,1.09,4.94,0,4,Job Portal,Yes,1104468
+G15_E00327,30,Female,Married,A/L,Customer Service,Galle,Intern,3,225006,22.1,2,6,28,4.49,3.13,1,19,Referral,No,2700072
+G15_E00585,35,Male,Married,Professional Qualification,Sales,Colombo,Part-time,2,121388,24,2,117,16,4.16,2.89,0,85,Referral,No,1456656
+G15_E00649,57,Male,Married,Professional Qualification,Operations,Matara,Part-time,4,71975,18.3,5,33,34,4.44,1.71,1,93,Job Portal,No,863700
+G15_E00428,34,Male,Married,Bachelor,Customer Service,Galle,permanent ,2,246546,9.5,3,102,25,2.52,2.55,2,21,Job Portal,Yes,2958552
+G15_E00082,48,Male,Married,Bachelor,HR,Galle,Contract,4,42555,7.5,1,47,18,3.47,3.48,2,51,Campus Hiring,No,510660
+G15_E00670,,Male,Single,Diploma,Operations,Kandy,permanent ,2,77560,17.6,4,80,19,4.22,3.07,4,5,Agency,Yes,930720
+G15_E00885,35,Female,Married,A/L,,Kandy,Permanent,3,246353,2.5,5,111,8,1.74,3.34,0,88,Job Portal,Yes,2956236
+G15_E00988,26,Male,Single,Bachelor,Customer Service,Galle,Part-time,4,66638,23.3,1,13,19,,3.37,1,70,Referral,No,799656
+G15_E00218,39,Female,Married,Bachelor,IT,Colombo,Intern,3,80708,15.6,3,78,26,3.34,1.33,3,34,Agency,No,968496
+G15_E00147,20,Male,Single,Bachelor,IT,Negombo,Permanent,4,105715,18.9,2,15,20,,4,1,88,Walk-in,No,1268580
+G15_E00807,,Male,Single,Professional Qualification,Finance,Galle,Part-time,4,248243,0.1,3,36,30,4.29,4.93,2,94,Walk-in,No,2978916
+G15_E00590,21,Female,Single,Professional Qualification,Production,Jaffna,Part-time,1,81086,18.6,3,33,28,4.19,2.86,2,18,LinkedIn,No,973032
+G15_E00817,50,Female,Married,Diploma,Operations,Colombo,Permanent,5,242444,24.8,1,29,0,4.51,1.86,1,64,Job Portal,No,2909328
+G15_E00572,31,Female,Married,Bachelor,IT,Colombo,Intern,1,199197,21.5,4,33,22,1.52,4.52,2,29,Job Portal,Yes,2390364
+G15_E00601,30,Male,Married,Professional Qualification,Sales,Negombo,Part-time,3,228849,1.4,5,74,31,4.08,1.5,2,72,Job Portal,No,2746188
+G15_E00786,28,Female,Single,Master,Marketing,Galle,Intern,4,145512,23.2,2,116,32,4.54,2.65,0,10,Walk-in,No,1746144
+G15_E00129,49,Female,Single,Professional Qualification,Logistics,Negombo,Intern,4,55767,12.8,2,96,13,2.8,1.16,3,74,Agency,No,669204
+G15_E00185,41,Male,Single,Professional Qualification,HR,Colombo,Permanent,3,56960,14.6,1,8,11,4.99,4.39,4,22,Referral,No,683520
+G15_E00379,46,Female,Single,Professional Qualification,Sales,Matara,Permanent,1,42553,1,5,16,15,3.01,4.44,2,30,Job Portal,No,510636
+G15_E00301,47,Male,Single,Diploma,Production,Colombo,Permanent,1,135897,8,1,72,39,,3.52,1,80,Referral,Yes,1766661
+G15_E00154,38,Female,Married,Master,Operations,Kandy,Part-time,4,40354,5.2,1,115,32,3.85,4.14,4,10,Walk-in,No,484248
+G15_E00541,22,Female,Single,Bachelor,Logistics,Kandy,Permanent,2,217957,24.5,2,108,1,4.21,3.26,0,17,Job Portal,No,2615484
+G15_E00721,45,Male,Married,Professional Qualification,Production,Kurunegala,Part-time,3,114902,17.7,4,50,9,4.94,4.76,2,71,Campus Hiring,No,1378824
+G15_E00996,24,Female,Single,Professional Qualification,IT,Jaffna,Intern,5,223361,1.3,5,112,16,3.38,3.86,1,90,LinkedIn,No,2680332
+G15_E00641,24,Male,Married,Bachelor,Customer Service,Negombo,Part-time,3,160778,6.8,5,15,32,1.94,2.6,4,43,Referral,No,1929336
+G15_E00009,52,Male,Married,Master,HR,Matara,Contract,5,34743,3.4,2,22,18,4.1,4.3,4,15,LinkedIn,No,416916
+G15_E00375,51,Male,Single,A/L,HR,Galle,Contract,4,58261,8.1,5,54,2,2.11,2.17,2,81,Referral,No,699132
+G15_E00251,56,Female,Married,Diploma,Sales,Kurunegala,Intern,4,205307,10.8,5,77,12,1.24,2.32,0,79,Campus Hiring,Yes,2463684
+G15_E00841,20,Female,Single,Professional Qualification,Sales,Matara,Intern,2,,6.3,2,30,21,1.8,4.66,0,63,Job Portal,Yes,
+G15_E00976,47,Female,Single,Master,Production,Colombo,Part-time,5,37750,11.8,1,39,9,1.74,4.46,1,73,Campus Hiring,No,453000
+G15_E00180,46,Male,Married,Professional Qualification,Finance,Jaffna,Intern,3,115478,21.2,3,49,31,3.46,2.62,4,82,Campus Hiring,Yes,1501214
+G15_E00416,21,Male,Single,Diploma,Production,Matara,Intern,1,226742,10.2,3,84,31,1.24,2.68,1,11,Referral,No,2720904
+G15_E00987,52,Male,Married,Master,Operations,Galle,Intern,1,201702,5.2,3,53,35,,1.54,0,46,Campus Hiring,Yes,2420424
+G15_E00244,50,Male,Married,Bachelor,HR,Kandy,Contract,3,217311,9.8,4,103,32,2.47,3.66,0,47,Job Portal,No,2607732
+G15_E00406,25,Female,Single,Professional Qualification,Production,Kandy,Contract,2,82401,3.9,,43,32,2.82,2.66,0,18,LinkedIn,No,988812
+G15_E00824,47,Male,Married,Bachelor,Finance,Kurunegala,Permanent,4,149966,16.3,3,20,2,4.29,4.28,0,37,LinkedIn,No,1799592
+G15_E00923,53,Male,Single,A/L,HR,Kurunegala,Contract,4,189670,22,3,84,20,1.58,4.64,3,35,Job Portal,Yes,2276040
+G15_E00736,35,Female,Married,Master,HR,Negombo,Part-time,3,35277,13.8,1,98,29,3.15,4.43,2,14,Job Portal,No,423324
+G15_E00146,34,Female,Single,Diploma,HR,Matara,Part-time,4,135621,17.7,4,86,34,4.43,3.09,3,67,Campus Hiring,No,1627452
+G15_E00838,43,Female,Married,Master,Finance,Kandy,Part-time,3,74565,4.5,1,6,37,2.17,4.2,3,57,Referral,Yes,894780
+G15_E00773,42,Female,Married,Master,Operations,Galle,Contract,5,74063,0.6,2,97,12,4.24,2.1,2,30,Campus Hiring,No,888756
+G15_E00909,57,Male,Single,Professional Qualification,HR,Kandy,Intern,2,223858,14.4,3,52,15,4.72,3.47,2,25,Walk-in,No,2686296
+G15_E00060,55,Male,Married,Bachelor,Production,Matara,Contract,1,170674,5.5,2,14,11,3.44,1.86,3,48,Campus Hiring,Yes,2048088
+G15_E00491,36,Female,Single,Professional Qualification,Customer Service,Galle,Contract,1,211878,13.5,1,39,16,3.97,3.46,1,28,LinkedIn,No,2542536
+G15_E00530,55,Male,Married,Professional Qualification,IT,Jaffna,Part-time,5,242166,24.9,2,101,12,2.1,3.33,3,36,Job Portal,No,2905992
+G15_E00142,26,Female,Single,Master,Customer Service,Kurunegala,Intern,4,88352,16,2,3,5,2.68,3.4,1,53,Job Portal,No,1060224
+G15_E00168,54,Male,Married,Diploma,Finance,Kurunegala,Part-time,2,188428,2.4,3,7,14,3.18,2.15,4,53,Job Portal,No,2261136
+G15_E00328,24,Male,Married,A/L,Production,Colombo,Permanent,3,185950,21.6,5,89,17,1.43,4.07,1,94,Agency,Yes,2231400
+G15_E00575,25,Female,Single,Diploma,Marketing,Kurunegala,Part-time,1,82415,15.3,2,112,13,3.95,2.29,3,26,Referral,No,988980
+G15_E00463,27,Female,Married,Diploma,Sales,Colombo,Intern,3,111863,6.2,5,40,31,4.7,3.67,4,4,Referral,No,1342356
+G15_E00067,56,Female,Married,Bachelor,HR,Colombo,Permanent,1,49452,9.4,,105,23,3.12,4.77,1,41,Job Portal,No,593424
+G15_E00039,49,Female,Single,Bachelor,Sales,Jaffna,Intern,4,156857,7.3,2,70,30,2.4,4.81,1,62,Agency,No,1882284
+G15_E00371,42,Male,Single,Bachelor,Logistics,Matara,Contract,5,70767,24.4,3,119,10,3.44,3.72,2,64,Walk-in,No,849204
+G15_E00134,25,Male,Married,Professional Qualification,Logistics,Kurunegala,Permanent,3,60483,6.3,5,115,25,2.22,4.33,0,60,LinkedIn,No,725796
+G15_E00042,47,Female,Single,Master,Logistics,Kandy,Intern,2,165794,11.3,5,106,21,1.24,3.54,0,14,Agency,No,1989528
+G15_E00874,23,Male,Married,A/L,IT,Galle,Contract,2,89656,16,3,94,21,1.25,3.91,2,39,Job Portal,Yes,1075872
+G15_E00004,36,Male,Single,A/L,Operations,Galle,Contract,2,50743,16.6,2,68,25,1.08,3.39,2,78,Campus Hiring,No,608916
+G15_E00661,33,Female,Single,Bachelor,Finance,Galle,Permanent,3,211046,5.2,3,66,35,3.32,1.54,3,89,Referral,No,2532552
+G15_E00434,59,Male,Single,Diploma,Logistics,Galle,Permanent,3,48892,0.7,1,71,29,3.24,4.57,0,53,Referral,No,586704
+G15_E00900,53,Female,Single,A/L,Production,Jaffna,Permanent,4,116931,6.1,3,18,17,4.62,1.04,1,25,Job Portal,No,1403172
+G15_E00182,37,Female,Married,Bachelor,Production,Matara,Permanent,5,193546,11.4,5,16,28,3.56,1.84,0,58,LinkedIn,Yes,2322552
+G15_E00600,60,Male,Single,A/L,,Galle,Permanent,2,227517,23,1,102,39,3.81,4.33,4,45,Job Portal,No,2730204
+G15_E00583,41,Female,Single,A/L,Logistics,Kurunegala,Permanent,4,102260,8,4,56,29,2.17,4.86,0,95,Referral,Yes,1227120
+G15_E00763,54,Male,Single,Bachelor,Marketing,Kurunegala,Permanent,2,224555,19.1,1,26,11,2.92,1.75,1,78,LinkedIn,No,2694660
+G15_E00729,36,Female,Single,Bachelor,Finance,Galle,Contract,4,153743,24.1,5,102,4,1.25,2.45,1,6,Referral,No,1844916
+G15_E00778,51,Female,Married,Professional Qualification,IT,Kurunegala,Contract,1,121891,17.9,2,60,12,4.38,3.26,1,9,Referral,No,1462692
+G15_E00364,27,Female,Single,Diploma,IT,Matara,Part-time,3,191346,22.1,1,34,34,3.09,1.15,2,50,LinkedIn,No,2296152
+G15_E00791,21,Male,Married,Master,Marketing,Jaffna,Part-time,5,118024,2.7,2,68,24,3.73,3.68,2,35,Job Portal,No,1416288
+G15_E00074,54,Female,Single,Master,Production,Galle,Permanent,2,33888,9.8,4,86,26,3.69,4.25,1,83,Walk-in,No,406656
+G15_E00834,58,Male,Single,Diploma,IT,Matara,Intern,2,235511,12.5,1,52,10,2.14,4.66,4,59,LinkedIn,No,2826132
+G15_E00305,31,Male,Married,Professional Qualification,HR,Negombo,Permanent,5,71827,10.2,4,105,32,3.29,3.07,0,10,Job Portal,No,861924
+G15_E00852,60,Female,Married,Professional Qualification,Customer Service,Jaffna,Intern,5,118283,8.9,2,98,24,1.18,4.27,2,52,LinkedIn,No,1419396
+G15_E00247,44,Male,Single,Master,Customer Service,Colombo,Permanent,4,151171,11.7,3,108,15,4.93,4.22,3,94,Campus Hiring,No,1662881
+G15_E00779,31,Male,Single,Master,Production,Colombo,Contract,2,130117,21.5,3,53,6,4.4,4.41,4,22,Agency,No,1561404
+G15_E00645,36,Female,Single,Master,Production,Jaffna,Part-time,1,92706,22.5,5,15,13,4.72,1.11,3,26,Agency,No,1112472
+G15_E00830,,Female,Single,Bachelor,Production,Matara,Permanent,1,87212,23.3,4,61,5,3.45,3.58,0,41,LinkedIn,No,1046544
+G15_E00239,21,Male,Single,Master,Operations,Negombo,Intern,5,128343,17.2,4,35,32,1.12,4.75,4,52,LinkedIn,Yes,1540116
+G15_E00958,29,Female,Married,A/L,Production,Kandy,Contract,5,140232,8.7,5,67,17,2,4.61,1,35,Agency,No,1682784
+G15_E00871,57,Male,Married,Professional Qualification,Marketing,Kandy,Contract,5,44858,15,5,64,16,2.43,4.06,4,92,Agency,No,538296
+G15_E00567,32,Female,Married,Master,Finance,Kurunegala,Intern,1,96755,17.6,5,118,31,1.94,1.9,3,6,Referral,No,1161060
+G15_E00967,49,Male,Single,Master,Customer Service,Kandy,Contract,4,191306,15.9,,8,29,3.23,1.27,1,65,Referral,No,2295672
+G15_E00756,41,Male,Married,Bachelor,Operations,Colombo,Contract,2,61152,16.9,2,92,14,1.09,1.29,2,10,Job Portal,No,733824
+G15_E00471,33,Female,Married,Bachelor,Logistics,Kandy,Permanent,4,154299,17.1,5,2,29,2.86,3.5,3,20,Job Portal,No,1851588
+G15_E00138,39,Male,Married,Professional Qualification,Customer Service,Colombo,Intern,5,65888,7.5,1,43,29,3.5,2.66,1,64,LinkedIn,Yes,790656
+G15_E00095,27,Female,Single,Bachelor,Production,Negombo,Intern,5,132201,0.9,5,0,9,1.06,2.56,1,15,Campus Hiring,No,1586412
+G15_E00120,28,Female,Married,A/L,Customer Service,Jaffna,Permanent,3,156588,1.2,2,38,5,4.27,1.44,2,37,Job Portal,Yes,1879056
+G15_E00333,44,Female,Single,Professional Qualification,Finance,Kurunegala,Intern,3,,15.3,5,30,16,3.6,4.92,0,49,Campus Hiring,No,
+G15_E00621,52,Male,Single,Bachelor,Operations,Colombo,Contract,1,127950,21,5,83,2,1.03,3.2,0,97,Agency,Yes,1535400
+G15_E00053,27,Male,Married,Bachelor,Customer Service,Kurunegala,Intern,1,63296,14.7,5,87,22,1.26,2.81,0,62,Referral,Yes,759552
+G15_E00496,26,Female,Married,Diploma,HR,Colombo,Part-time,2,34826,17.9,4,13,29,1.48,2.38,3,17,Agency,Yes,417912
+G15_E00910,60,Male,Single,Bachelor,Customer Service,Colombo,Contract,5,31582,21.9,3,27,32,1.59,4.8,2,17,LinkedIn,No,378984
+G15_E00622,56,Female,Married,Master,Finance,Galle,Permanent,2,170201,16,2,7,12,4.25,4.7,3,31,Campus Hiring,No,2042412
+G15_E00614,34,Female,Married,Bachelor,Finance,Kandy,Intern,2,63251,20.3,1,108,28,2.4,3.98,1,83,Referral,Yes,759012
+G15_E00653,56,Male,Single,A/L,IT,Jaffna,Permanent,4,198816,20.3,5,13,8,2.87,1.41,4,71,Referral,Yes,2385792
+G15_E00422,36,Male,Single,Diploma,HR,Matara,Permanent,2,158292,13.1,4,22,33,,1.1,2,91,Job Portal,Yes,1899504
+G15_E00099,44,Female,Single,A/L,HR,Kandy,Part-time,4,-25000,2.8,5,57,26,4.53,4.17,2,56,Referral,No,-300000
+G15_E00498,56,Female,Married,Professional Qualification,HR,Kurunegala,Intern,2,220679,21.4,5,4,31,9,3.99,2,25,LinkedIn,No,2648148
+G15_E00613,48,Male,Single,A/L,Logistics,Galle,Permanent,5,61891,2,3,61,13,3.26,2.17,0,61,Referral,No,742692
+G15_E00005,51,Female,Single,Professional Qualification,Operations,Matara,Part-time,5,138625,17.4,4,90,31,2.45,4.27,1,6,Job Portal,No,1663500
+G15_E00718,56,Male,Married,Bachelor,Operations,Colombo,Intern,4,153131,0.7,5,80,27,1.19,2.92,3,36,Walk-in,No,1837572
+G15_E00222,59,Female,Married,Diploma,Logistics,Galle,Permanent,1,44689,10.8,3,107,10,4.91,1.43,2,66,Campus Hiring,No,536268
+G15_E00986,45,Male,Married,Diploma,Production,Negombo,Permanent,1,237376,22.9,4,77,33,2.84,1.85,0,75,Job Portal,No,2848512
+G15_E00930,54,Female,Married,Bachelor,Production,Matara,Part-time,5,158307,18,3,0,29,1.37,4.84,3,31,Referral,No,1899684
+G15_E00731,35,Male,Married,Master,Operations,Jaffna,Permanent,4,243991,7.2,2,86,13,4.21,4.84,4,27,Job Portal,No,2927892
+G15_E00625,34,Male,Married,Bachelor,Production,Kandy,Part-time,2,37365,14,1,118,39,2.8,1.94,2,47,LinkedIn,No,448380
+G15_E00331,38,Male,Single,Professional Qualification,IT,Matara,Part-time,5,128303,21.7,5,13,32,3.91,1.04,1,79,Job Portal,No,1539636
+G15_E00124,29,Male,Married,Bachelor,Finance,Jaffna,Part-time,1,125998,7.4,5,105,5,3.75,4.3,1,44,Campus Hiring,No,1511976
+G15_E00603,24,Male,Single,Bachelor,Production,Matara,Intern,2,225272,21.1,2,69,18,2.75,2.44,1,75,Walk-in,No,2703264
+G15_E00877,48,Female,Married,A/L,IT,Negombo,Part-time,3,,20.4,5,105,22,2.64,1.14,2,21,LinkedIn,Yes,
+G15_E00062,24,Female,Married,A/L,Sales,Matara,Intern,4,124814,4.9,3,68,31,4.42,2.74,3,76,Job Portal,No,1497768
+G15_E00925,59,Male,Single,Diploma,Marketing,Jaffna,Intern,2,208132,20.1,2,24,38,3.74,3.09,0,68,Walk-in,No,2497584
+G15_E00043,34,Female,Married,Diploma,Logistics,Kandy,Contract,5,72475,3.4,5,1,6,1.31,3.13,1,77,Job Portal,Yes,869700
+G15_E00634,23,Female,Married,Diploma,HR,Matara,Part-time,4,-5000,15.5,2,6,5,3.97,1.7,2,85,Agency,No,-60000
+G15_E00184,38,Female,Married,A/L,IT,Galle,Intern,3,77636,12.4,4,106,6,1.4,4.18,1,17,Agency,Yes,931632
+G15_E00202,58,Female,Single,Bachelor,Production,Kandy,Intern,4,112510,9.6,2,55,28,3.31,3.74,3,42,Campus Hiring,No,1350120
+G15_E00765,59,Female,Married,Professional Qualification,Finance,Jaffna,Contract,3,33717,2.9,3,29,9,4.25,1.73,1,17,Agency,No,404604
+G15_E00723,50,Male,Single,Professional Qualification,HR,Jaffna,Part-time,4,208004,6.8,3,53,6,2.66,3.06,4,16,Walk-in,No,2496048
+G15_E00014,26,Male,Single,Diploma,Logistics,Negombo,Part-time,5,247302,13.9,4,78,11,2.31,1.17,0,89,Agency,No,2967624
+G15_E00727,20,Female,Married,Master,Marketing,Galle,Part-time,2,175243,5,1,18,27,4.2,3.46,1,50,Job Portal,Yes,2102916
+G15_E00826,38,Male,Single,A/L,Logistics,Kandy,Permanent,5,55134,14.9,2,29,15,2.23,2.74,0,85,Agency,No,661608
+G15_E00812,21,Female,Married,Bachelor,Marketing,Jaffna,Contract,5,53860,0.3,2,67,26,1.75,2.52,4,18,Referral,No,646320
+G15_E00854,39,Male,Single,A/L,Logistics,Galle,Intern,1,70800,4.2,3,23,26,4.58,4.05,3,58,Referral,Yes,849600
+G15_E00912,40,Male,Married,Master,Sales,Kandy,Part-time,1,136182,8.6,1,31,2,3.88,1.43,4,46,Job Portal,Yes,1634184
+G15_E00162,46,Female,Married,Master,,Kurunegala,Part-time,2,39939,1.8,3,113,36,3.43,4.51,4,25,Walk-in,No,479268
+G15_E00295,20,Female,Married,A/L,Customer Service,Galle,Part-time,2,87880,13.2,5,27,2,1.92,1,3,66,Walk-in,No,1054560
+G15_E00057,47,Male,Single,Diploma,Operations,Kandy,Part-time,5,124672,4,5,98,24,2.08,4.24,4,47,Walk-in,No,1496064
+G15_E00324,25,Female,Single,Professional Qualification,IT,Matara,Permanent,5,46217,2.2,5,102,35,1.51,4.85,2,73,Job Portal,Yes,554604
+G15_E00856,43,Male,Single,Diploma,Logistics,Kurunegala,Intern,4,235265,17.2,1,8,22,1.88,4.82,2,68,Agency,No,2823180
+G15_E00402,46,Male,Married,A/L,IT,Jaffna,Intern,1,235864,15.1,4,82,20,2.3,3.26,2,65,Campus Hiring,No,2830368
+G15_E00628,26,Female,Single,Master,Operations,Jaffna,Intern,3,129337,23.5,4,77,37,2.76,3.02,0,31,Referral,No,1552044
+G15_E00553,23,Female,Married,Diploma,Marketing,Galle,Intern,1,180556,12,,116,19,4.22,1.15,3,20,Walk-in,Yes,2166672
+G15_E00781,36,Male,Married,A/L,Customer Service,Jaffna,Part-time,4,129532,15.8,2,14,11,1.84,1.47,1,45,LinkedIn,No,1554384
+G15_E00507,32,Male,Married,Bachelor,Customer Service,Colombo,Contract,2,158000,16.1,3,68,2,3.07,2.48,1,23,LinkedIn,No,1896000
+G15_E00943,38,Female,Married,A/L,,Kurunegala,Intern,5,193076,11.8,1,91,12,3.27,1.68,1,17,Referral,No,2316912
+G15_E00899,40,Female,Married,Professional Qualification,Customer Service,Galle,Part-time,1,214619,1.4,5,89,2,2.5,2.26,2,23,Agency,No,2575428
+G15_E00793,21,Male,Single,Master,HR,Matara,Permanent,4,193160,0.3,5,108,39,1.85,1.93,1,90,Campus Hiring,No,2317920
+G15_E00654,31,Female,Married,A/L,Marketing,Negombo,Part-time,4,53677,2.2,2,50,19,2.48,3.79,4,39,Agency,No,644124
+G15_E00678,56,Female,Single,Bachelor,Customer Service,Colombo,Contract,3,248681,23.7,5,103,12,1.76,2.62,4,49,Campus Hiring,No,2984172
+G15_E00576,22,Male,Married,Master,Production,Colombo,Part-time,5,69414,8.3,1,92,10,4.99,1.02,3,11,Job Portal,No,832968
+G15_E00683,31,Male,Married,A/L,Logistics,Kandy,Contract,5,0,1.9,4,63,29,4.88,3.55,4,41,Job Portal,No,0
+G15_E00078,49,Female,Married,Bachelor,Finance,Matara,Part-time,3,226672,23.8,4,66,6,2.63,1.15,4,70,LinkedIn,Yes,2720064
+G15_E00181,22,Female,Single,Diploma,HR,Kurunegala,Intern,1,114464,11.8,1,9,14,,1.81,4,39,Walk-in,Yes,1373568
+G15_E00955,28,Male,Married,Bachelor,Production,Matara,Intern,4,222790,18.7,4,42,15,1.86,3.28,4,56,Agency,No,2673480
+G15_E00739,36,Female,Married,A/L,Production,Matara,Contract,2,245724,18.7,2,31,4,2.96,4.39,3,58,Walk-in,No,2948688
+G15_E00353,47,Female,Married,Master,HR,Galle,Intern,2,117958,15.4,3,84,9,4.7,2.34,1,37,LinkedIn,No,1415496
+G15_E00010,58,Male,Single,Diploma,Logistics,Negombo,Intern,5,83204,20.4,4,38,6,4.41,5,1,95,Campus Hiring,Yes,998448
+G15_E00487,43,Female,Single,Bachelor,IT,Kandy,Contract,2,169984,1.9,2,25,27,4.82,3.9,0,91,Campus Hiring,No,2039808
+G15_E00866,20,Female,Single,Master,Finance,Matara,Contract,2,232378,16.1,3,63,28,3.62,3.76,0,68,Campus Hiring,Yes,2788536
+G15_E00170,55,Female,Single,A/L,Operations,Kurunegala,Permanent,1,33594,21.6,5,52,17,3.14,1.15,2,89,Walk-in,No,403128
+G15_E00398,47,Male,Married,Master,Logistics,Jaffna,Contract,1,95709,12.9,1,60,30,2.96,3.9,4,91,Agency,No,1148508
+G15_E00340,57,Male,Single,Bachelor,Production,Negombo,Contract,2,94357,15.5,,66,3,4.17,2.56,4,96,Walk-in,No,1132284
+G15_E00017,24,Female,Married,Master,Sales,Negombo,Permanent,4,106066,13.1,5,0,31,3.26,2.84,3,49,Referral,Yes,1272792
+G15_E00344,21,Female,Married,A/L,Production,Kurunegala,Intern,1,90575,20.9,1,61,13,4.85,4.2,3,5,Job Portal,No,1086900
+G15_E00206,50,Female,Single,Diploma,Logistics,Kandy,Permanent,4,80689,14.5,5,87,1,3.85,2.16,1,42,LinkedIn,No,968268
+G15_E00230,60,Male,Single,Professional Qualification,HR,Kurunegala,Part-time,5,177609,6.5,2,102,16,3.54,2.78,4,18,LinkedIn,No,2131308
+G15_E00708,36,Male,Married,Professional Qualification,Operations,Kurunegala,Permanent,5,188577,13.1,2,5,4,3.25,1.35,3,7,Referral,Yes,2262924
+G15_E00461,57,Male,Married,Diploma,Customer Service,Matara,Part-time,1,183907,8.7,5,86,34,4.94,2.68,3,5,Agency,Yes,2206884
+G15_E00516,,Male,Single,Bachelor,Operations,Negombo,Part-time,4,99141,24.4,2,11,24,4.01,3.01,3,58,Walk-in,No,1189692
+G15_E00037,41,Female,Married,Master,Marketing,Kandy,Intern,3,202373,22.1,5,52,21,3.16,2.68,3,98,Walk-in,Yes,2428476
+G15_E00175,53,Female,Married,Professional Qualification,Sales,Negombo,Contract,1,999999,22.2,1,84,4,1.3,3.98,2,71,Agency,No,11999988
+G15_E00843,22,Female,Single,Professional Qualification,,Jaffna,Contract,3,132576,4.1,1,3,10,4.54,3.82,3,33,Referral,No,1590912
+G15_E00901,32,Male,Single,Bachelor,Finance,Negombo,Intern,5,232392,7.2,4,114,37,1.37,3.91,4,77,Job Portal,Yes,2788704
+G15_E00639,52,Male,Single,Diploma,Finance,Kurunegala,Intern,1,78030,18.6,1,67,37,3.39,4.59,2,23,Job Portal,No,936360
+G15_E00570,24,Female,Single,Diploma,Operations,Galle,Permanent,1,144769,12.6,4,0,5,1.54,2.8,4,35,Job Portal,yes,1737228
+G15_E00811,26,Male,Single,A/L,Marketing,Jaffna,Permanent,5,39648,15.6,3,118,22,4.88,2.94,2,69,Agency,No,475776
+G15_E00032,36,Male,Single,Diploma,Marketing,Negombo,Intern,3,151904,15.8,5,117,30,1.87,3.03,1,5,Campus Hiring,No,1822848
+G15_E00816,30,Male,Single,Master,Marketing,Negombo,Permanent,5,230996,1.4,3,18,9,2.39,2.11,3,69,Job Portal,No,2771952
+G15_E00249,56,Female,Married,A/L,Customer Service,Kurunegala,Permanent,4,140881,12.1,2,118,29,3.59,3.63,1,57,LinkedIn,Yes,1690572
+G15_E00409,47,Male,Single,Bachelor,Finance,Jaffna,Contract,3,100170,7.2,3,42,8,4.41,2.17,0,31,Campus Hiring,No,1202040
+G15_E00949,43,Female,Married,Diploma,Finance,Kandy,Permanent,3,57959,9.9,2,77,28,3.49,2.13,3,16,LinkedIn,Yes,695508
+G15_E00256,57,Female,Married,A/L,Sales,Jaffna,Permanent,5,97569,4,5,47,8,1.9,2.49,3,65,Job Portal,No,1170828
+G15_E00460,33,Male,Married,A/L,Logistics,Matara,Intern,5,73590,17.8,1,83,4,4.14,1.03,1,97,Agency,No,883080
+G15_E00883,45,Male,Single,Diploma,Production,Negombo,Intern,3,173682,10.6,4,67,36,2.32,3.88,0,54,Campus Hiring,No,2084184
+G15_E00417,27,Female,Single,Master,Sales,Kurunegala,Intern,1,118632,3.4,5,26,15,1.18,3.09,2,1,Job Portal,No,1423584
+G15_E00036,20,Male,Married,Diploma,HR,Negombo,Intern,2,124060,21.8,2,79,20,3.37,1.21,1,1,Campus Hiring,No,1488720
+G15_E00107,25,Female,Married,Diploma,Marketing,Kurunegala,Intern,4,218940,2,1,57,32,2.02,2.44,1,14,Job Portal,No,2627280
+G15_E00232,24,Male,Single,A/L,Finance,Colombo,Permanent,3,113562,24.3,5,100,10,4.32,3.79,3,94,Agency,Yes,1362744
+G15_E00070,47,Male,Married,Diploma,Marketing,Kandy,Contract,1,127394,19.9,1,24,38,,3.08,2,31,Referral,No,1528728
+G15_E00308,35,Male,Married,Diploma,Customer Service,Kurunegala,Contract,1,235068,1.4,2,98,38,2.59,1.58,0,28,Job Portal,Yes,2350680
+G15_E00110,21,Female,Single,Bachelor,,Colombo,Intern,2,39549,4.1,1,48,26,1.72,3.96,2,95,Referral,Yes,474588
+G15_E00740,57,Female,Married,Bachelor,HR,Negombo,Contract,1,214072,4.9,1,77,12,2.21,1.85,3,30,Campus Hiring,No,2568864
+G15_E00632,43,Male,Married,A/L,Customer Service,Colombo,Part-time,5,189954,16.4,3,114,11,2.55,3.28,2,90,Walk-in,Yes,2279448
+G15_E00933,40,Female,Married,A/L,Finance,Negombo,Contract,5,131700,6.9,2,12,13,3.68,4.19,4,47,LinkedIn,No,1580400
+G15_E00627,47,Male,Single,Diploma,,Colombo,Part-time,1,132781,8.8,2,106,18,1.81,1.87,2,44,Job Portal,Yes,1593372
+G15_E00787,36,Male,Single,A/L,Production,Jaffna,Intern,4,243423,15.6,2,106,2,4.15,4.77,2,61,LinkedIn,No,2921076
+G15_E00293,20,Male,Married,Master,,Colombo,Permanent,2,145055,16.4,3,69,13,3.64,2.3,2,53,Job Portal,Yes,1740660
+G15_E00291,57,Female,Single,Professional Qualification,Operations,Matara,Part-time,4,234368,13.3,3,85,3,1.55,1.98,3,92,LinkedIn,No,2812416
+G15_E00052,47,Male,Married,Master,Operations,Negombo,Contract,1,50687,17.3,2,45,33,3.84,3.38,0,89,Agency,No,608244
+G15_E00902,20,Male,Single,Diploma,Marketing,Negombo,Contract,1,248021,8.5,2,101,8,1.34,2.73,0,74,Walk-in,No,2976252
+G15_E00517,55,Female,Single,Master,Production,Galle,Part-time,4,114217,22.7,5,86,14,1.83,1.32,0,44,Agency,Yes,1370604
+G15_E00574,,Male,Married,Diploma,Customer Service,Kandy,Permanent,1,50243,4.8,3,53,15,2.29,3.7,2,50,LinkedIn,No,602916
+G15_E00091,20,Male,Single,Diploma,Production,Galle,Contract,2,120488,7.6,4,27,20,4.45,3.84,4,50,Agency,Yes,1445856
+G15_E00346,45,Female,Married,Bachelor,Marketing,Negombo,Part-time,4,90303,19.3,1,84,31,4.33,4.51,1,91,LinkedIn,No,1083636
+G15_E00746,55,Male,Single,Master,IT,Kandy,Permanent,4,42908,12.7,4,78,20,,2.22,1,83,Campus Hiring,Yes,514896
+G15_E00658,21,Male,Married,Professional Qualification,Sales,Negombo,Intern,4,196531,5.3,4,41,33,2.58,1.84,0,72,Walk-in,Yes,2358372
+G15_E00458,51,Female,Married,Bachelor,Production,Matara,Permanent,3,50048,6.8,4,84,7,1.18,3.35,1,87,Agency,No,600576
+G15_E00212,27,Female,Married,Diploma,Marketing,Colombo,Contract,2,138632,16.9,3,104,9,3.28,1.06,0,61,Job Portal,No,1663584
+G15_E00248,37,Male,Single,Diploma,Customer Service,Galle,Contract,4,154288,14.9,5,100,31,2.68,4.42,3,93,Walk-in,No,1851456
+G15_E00442,41,Male,Married,Professional Qualification,Finance,Kurunegala,Part-time,3,119003,3,5,45,21,4.09,3.31,3,80,Agency,No,1428036
+G15_E00768,24,Male,Married,Professional Qualification,Sales,Kurunegala,Part-time,1,106396,10,3,74,7,4.9,1.25,3,83,Walk-in,No,1276752
+G15_E00250,,Male,Married,Master,Logistics,Colombo,Part-time,5,215260,1.2,3,73,10,4.39,1.39,3,85,Referral,Yes,2583120
+G15_E00130,42,Male,Married,Diploma,Marketing,Kandy,Contract,5,167827,0.7,1,66,30,2.15,2.56,2,71,Job Portal,No,2013924
+G15_E00984,21,Female,Single,A/L,IT,Matara,Permanent,1,182487,10.5,2,21,18,4.07,3.08,1,13,LinkedIn,No,2189844
+G15_E00470,38,Male,Single,Professional Qualification,Production,Matara,Contract,2,103191,18.4,1,61,8,2.99,1.88,3,6,Agency,No,1238292
+G15_E00125,60,Male,Single,Professional Qualification,Customer Service,Colombo,Permanent,3,105237,14,3,43,22,1.31,3.54,3,97,Campus Hiring,Yes,1262844
+G15_E00769,53,Female,Married,Master,IT,Kandy,Part-time,3,134499,13.4,1,91,29,3.61,2.95,0,38,Referral,No,1613988
+G15_E00825,58,Male,Married,Diploma,Operations,Matara,Intern,5,164763,4,4,111,38,1.16,2.43,2,80,Job Portal,Yes,1977156
+G15_E00320,50,Male,Single,Professional Qualification,IT,Negombo,Permanent,3,249029,23.4,4,94,33,2.46,3.93,3,89,Agency,No,2988348
+G15_E00804,31,Male,Single,A/L,IT,Colombo,Part-time,5,118251,17.9,3,91,5,4.48,3.73,1,52,LinkedIn,No,1537263
+G15_E00483,45,Female,Single,Diploma,Customer Service,Colombo,Contract,1,54884,18.8,3,81,14,4.37,3.82,2,83,Walk-in,No,658608
+G15_E00897,23,Female,Married,Diploma,IT,Jaffna,Intern,2,206611,23,3,7,16,4.68,2.53,0,52,Walk-in,Yes,2479332
+G15_E00370,29,Female,Single,A/L,Sales,Colombo,Part-time,5,93643,2.4,3,71,9,3.94,4.29,1,3,Referral,No,1123716
+G15_E00397,40,Male,Married,Professional Qualification,HR,Galle,Contract,3,145105,15.5,1,23,9,3.04,1.99,2,88,Agency,Yes,1741260
+G15_E00717,27,Male,Single,Professional Qualification,Operations,Jaffna,Part-time,4,98702,21.9,5,48,14,1.91,4.11,2,11,Walk-in,Yes,1184424
+G15_E00919,38,Female,Single,Master,Logistics,Jaffna,Permanent,1,130296,0.6,5,49,8,4.26,3.67,4,6,Walk-in,Yes,1563552
+G15_E00221,35,Female,Married,Master,Production,Kandy,Part-time,1,139771,23.6,3,3,16,3.36,3.97,1,69,Job Portal,No,1677252
+G15_E00810,60,Female,Married,Diploma,Marketing,Matara,Part-time,1,101675,2.7,2,75,23,2.1,3.59,2,57,Referral,No,1220100
+G15_E00696,54,Male,Married,Bachelor,HR,Kurunegala,Permanent,1,106700,20.9,4,100,10,2.69,1.47,2,90,Walk-in,No,1280400
+G15_E00802,24,Female,Married,Professional Qualification,Customer Service,Jaffna,Part-time,3,171529,18.9,3,107,24,2.24,2.36,1,23,Walk-in,No,2058348
+G15_E00743,22,Female,Single,Professional Qualification,Operations,Negombo,Permanent,2,248436,9.9,1,91,9,1.38,1.89,1,63,LinkedIn,No,2981232
+G15_E00888,47,Female,Single,Master,Operations,Matara,Contract,5,83197,8.2,5,53,18,0,2.66,2,45,Walk-in,No,998364
+G15_E00278,22,Male,Married,Bachelor,Operations,Galle,Part-time,1,135749,7.8,2,60,26,2.04,1.93,1,33,Job Portal,No,1628988
+G15_E00299,47,Male,Married,Bachelor,Marketing,Colombo,Intern,2,171939,7.8,1,97,28,3.99,4.17,0,54,Walk-in,Yes,2063268
+G15_E00611,24,Female,Married,Professional Qualification,Sales,Matara,Part-time,1,88561,12.6,5,89,9,4.15,3.61,3,7,LinkedIn,No,1062732
+G15_E00548,29,Female,Single,A/L,IT ,Jaffna,Permanent,1,199388,0.8,2,83,25,1.68,3.58,0,50,Campus Hiring,No,2392656
+G15_E00608,52,Female,Single,Diploma,Operations,Kurunegala,Intern,1,136810,4.2,5,54,14,,2.95,3,6,Referral,Yes,1641720
+G15_E00264,46,Female,Married,Diploma,IT,Jaffna,Permanent,4,160142,6.2,5,111,11,4.46,4.55,2,26,Referral,Yes,1921704
+G15_E00952,46,Male,Single,Bachelor,Logistics,Kandy,Part-time,5,62997,19.2,1,25,33,3.46,1.15,2,95,LinkedIn,Yes,755964
+G15_E00927,24,Female,Married,Professional Qualification,Sales,Galle,Permanent,3,39085,1,2,67,31,1.92,3.09,2,5,Job Portal,No,469020
+G15_E00085,32,Female,Married,Bachelor,HR,Kurunegala,Intern,5,183700,18.4,2,53,22,2.43,1.01,0,8,Walk-in,No,2204400
+G15_E00970,28,Male,Married,Master,Customer Service,Galle,Permanent,4,216038,18.7,2,81,15,1.05,4.97,0,15,Agency,No,2592456
+G15_E00481,59,Male,Single,Diploma,Customer Service,Kandy,Permanent,5,144912,12.5,3,87,6,3.43,2.31,2,19,Referral,No,1738944
+G15_E00355,37,Female,Married,Bachelor,Marketing,Kurunegala,Contract,3,81937,8.4,1,82,34,2.54,1.26,2,6,Job Portal,No,983244
+G15_E00806,58,Male,Single,Bachelor,Customer Service,Kandy,Permanent,1,52703,4.1,5,85,8,1.45,3.57,2,93,Agency,No,632436
+G15_E00560,56,Female,Married,Master,Logistics,Negombo,Contract,2,39900,8.1,2,64,14,3.76,2.08,0,1,Job Portal,No,478800
+G15_E00685,16,Male,Married,A/L,Finance,Colombo,Part-time,5,148484,4.3,2,63,3,2.75,3.9,3,92,Agency,No,1781808
+G15_E00709,58,Male,Married,Master,Logistics,Jaffna,Part-time,4,38667,22.6,5,54,28,3.07,1.08,0,64,Agency,No,464004
+G15_E00440,57,Male,Married,Diploma,Sales,Galle,Contract,2,142531,2,3,10,10,3.87,3.06,0,37,Agency,No,1710372
+G15_E00728,37,Male,Married,A/L,Finance,Colombo,Part-time,2,193964,11.3,1,95,2,3.35,1.13,4,5,LinkedIn,No,2327568
+G15_E00179,54,Female,Single,Diploma,Operations,Matara,Part-time,5,,14.5,4,116,5,1.88,4.69,2,31,Referral,Yes,
+G15_E00190,41,Male,Single,Diploma,Marketing,Matara,Part-time,5,160240,20.4,5,18,39,3.55,1.24,2,87,Walk-in,No,1922880
+G15_E00595,46,Male,Married,Bachelor,Operations,Galle,Contract,1,175575,21.6,5,47,35,4.31,4.57,1,71,Walk-in,Yes,2106900
+G15_E00008,32,Male,Single,Master,HR,Kandy,Permanent,3,174972,14.1,3,35,3,3.61,3.99,4,55,LinkedIn,Yes,2099664
+G15_E00594,20,Female,Single,A/L,Production,Matara,Part-time,2,84094,12.3,,82,10,2.83,4.4,2,9,Campus Hiring,No,1009128
+G15_E00473,36,Female,Married,Master,IT,Kurunegala,Part-time,5,126582,24.9,2,80,5,2.74,1.29,2,94,LinkedIn,No,1518984
+G15_E00269,42,Female,Single,Professional Qualification,Operations,Negombo,Contract,4,48773,23.1,3,35,10,2.01,1.05,1,9,Campus Hiring,No,585276
+G15_E00151,31,Female,Married,Professional Qualification,Production,Colombo,Intern,3,248688,18.8,3,78,10,3.44,3.82,2,54,Job Portal,No,2984256
+G15_E00144,42,Male,Single,Diploma,Sales,Galle,Intern,4,89842,7.1,7,75,3,4.11,2.6,2,25,LinkedIn,Yes,1078104
+G15_E00832,41,Male,Married,Diploma,Production,Matara,Part-time,3,85027,0.9,1,38,3,4.25,4.15,2,62,Agency,No,1020324
+G15_E00833,45,Male,Married,A/L,Production,Kandy,Part-time,5,157347,17.5,1,12,1,4.55,3.14,1,92,Referral,Yes,1888164
+G15_E00705,36,Female,Married,Diploma,Sales,Negombo,Permanent,4,152101,23.9,5,86,8,2.65,2.26,0,51,LinkedIn,No,1825212
+G15_E00087,25,Female,Single,Diploma,HR,Kurunegala,Permanent,5,144694,9,5,109,32,1.36,3.7,0,35,Walk-in,No,1736328
+G15_E00497,37,Female,Single,Master,Sales,Colombo,Contract,5,211690,11.2,1,60,23,2.23,4.1,2,99,Job Portal,No,2116900
+G15_E00096,25,Male,Married,Diploma,Customer Service,Kurunegala,Permanent,3,66954,22.3,2,100,38,2.12,1.09,0,61,Agency,Yes,803448
+G15_E00490,56,Male,Single,Professional Qualification,HR,Colombo,Intern,2,146120,23,,43,12,3.76,1.97,3,1,Agency,No,1753440
+G15_E00682,55,Male,Single,Professional Qualification,IT,Negombo,Permanent,1,,24.8,4,96,5,3.23,1.35,2,42,Referral,No,
+G15_E00965,41,Male,Married,Diploma,Finance,Jaffna,Part-time,2,171312,2.2,2,43,28,1.15,3.93,1,5,Campus Hiring,No,2055744
+G15_E00277,48,Male,Single,Bachelor,Sales,Matara,Part-time,3,212499,0.5,,114,38,2.27,1.15,1,25,Job Portal,Yes,2549988
+G15_E00650,39,Male,Married,Professional Qualification,,Negombo,Permanent,2,100565,19.8,1,51,32,1.56,2.18,0,78,Referral,Yes,1206780
+G15_E00224,23,Female,Married,Professional Qualification,Sales,Matara,Contract,5,68008,3.3,3,117,30,3.62,4.26,1,86,Walk-in,No,816096
+G15_E00140,42,Male,Married,A/L,Production,Colombo,Permanent,3,132126,13.3,4,116,32,1.08,1.92,4,66,Agency,No,1585512
+G15_E00950,,male ,Married,A/L,Logistics,Kurunegala,Part-time,2,83463,19.9,5,48,11,4.43,4.68,2,79,Agency,Yes,1001556
+G15_E00890,41,Male,Single,Diploma,Finance,Kurunegala,Contract,5,79507,13.4,3,95,34,4.86,2.76,0,68,Agency,Yes,954084
+G15_E00111,34,Female,Married,A/L,Production,Jaffna,Part-time,4,129507,9.6,5,106,16,3.38,3.87,0,27,Job Portal,Yes,1554084
+G15_E00445,42,male ,Married,A/L,Operations,Kandy,Contract,1,57469,13.1,4,50,14,2.88,1.62,2,98,Agency,Yes,689628
+G15_E00068,59,male ,Single,Master,Sales,Negombo,Intern,5,226205,16.4,4,50,3,1.14,1.82,4,27,Job Portal,No,2714460
+G15_E00330,25,Male,Single,Master,Marketing,Kurunegala,Intern,3,170408,15.7,3,38,35,4.8,3.61,2,83,Agency,No,2044896
+G15_E00666,41,Female,Married,A/L,Logistics,Negombo,Intern,4,55528,13.1,1,53,10,2.48,3.72,4,37,Job Portal,No,666336
+G15_E00997,53,Male,Single,Bachelor,Logistics,Jaffna,Part-time,2,115705,16.6,3,108,15,4.85,2.35,3,86,Referral,No,1388460
+G15_E00579,23,Female,Single,Bachelor,Sales,Matara,Part-time,1,127485,6.7,4,28,38,2.64,3.65,3,99,Agency,No,1529820
+G15_E00275,,Male,Single,A/L,Marketing,Matara,Contract,4,174322,14.9,2,101,8,3.2,3.86,3,93,Referral,Yes,2091864
+G15_E00033,37,Male,Married,Diploma,Operations,Galle,Part-time,3,179386,7.7,4,30,4,2.78,1.65,3,20,Job Portal,Yes,2152632
+G15_E00233,29,Male,Single,Bachelor,IT,Colombo,Part-time,2,93838,16.7,4,110,0,3.85,1.75,0,79,Walk-in,Yes,1126056
+G15_E00203,49,Female,Married,A/L,Logistics,Galle,Contract,2,140202,4.5,3,59,28,2.67,2.64,1,70,Campus Hiring,No,1682424
+G15_E00133,22,Female,Married,Bachelor,HR,Kurunegala,Part-time,4,83174,9.7,2,36,31,4.71,3.73,1,78,Walk-in,No,998088
+G15_E00018,21,Female,Married,Professional Qualification,,Colombo,Contract,1,185304,22.6,4,20,12,4.15,2.06,3,29,Job Portal,Yes,2223648
+G15_E00350,26,Female,Single,Professional Qualification,Logistics,Jaffna,Contract,5,183047,2,4,30,39,6.5,4.69,0,62,Agency,Yes,2196564
+G15_E00393,48,Male,Single,Master,Marketing,Jaffna,Part-time,2,177004,1.6,2,86,27,1.83,2.36,4,20,Walk-in,No,2124048
+G15_E00271,38,Male,Married,Diploma,Marketing,Galle,Intern,5,219106,18.8,3,102,25,3.47,3.05,4,50,Agency,No,2629272
